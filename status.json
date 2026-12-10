@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:44:49+09:00",
+  "updated_at": "2026-12-10T10:45:37+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -91,56 +91,48 @@
       "number": 48448036414,
       "title": "직원 작업 실행",
       "state": "fail",
-      "workflow": "agent-worker",
       "updated_at": "2026-12-10T10:23:55+09:00"
     },
     {
       "number": 48448015345,
       "title": "자동 출근 배분",
       "state": "done",
-      "workflow": "daily-auto-shift",
       "updated_at": "2026-12-10T10:23:46+09:00"
     },
     {
       "number": 48447731179,
       "title": "직원 작업 실행",
       "state": "skip",
-      "workflow": "agent-worker",
       "updated_at": "2026-12-10T10:21:44+09:00"
     },
     {
       "number": 48447604694,
       "title": "자동 출근 배분",
       "state": "done",
-      "workflow": "daily-auto-shift",
       "updated_at": "2026-12-10T10:20:50+09:00"
     },
     {
       "number": 48447090164,
       "title": "직원 작업 실행",
       "state": "done",
-      "workflow": "agent-worker",
       "updated_at": "2026-12-10T10:17:11+09:00"
     },
     {
       "number": 48447078680,
       "title": "직원 작업 실행",
       "state": "done",
-      "workflow": "agent-worker",
       "updated_at": "2026-12-10T10:17:06+09:00"
     },
     {
       "number": 48446729942,
       "title": "직원 작업 실행",
       "state": "skip",
-      "workflow": "agent-worker",
       "updated_at": "2026-12-10T10:14:39+09:00"
     },
     {
       "number": 48446729526,
       "title": "직원 작업 실행",
       "state": "skip",
-      "workflow": "agent-worker",
       "updated_at": "2026-12-10T10:14:39+09:00"
     }
   ]

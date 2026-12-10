@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:42:48+09:00",
+  "updated_at": "2026-12-10T18:20:56+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -29,64 +29,88 @@
   "kpi": {
     "open_issues": 0,
     "open_prs": 0,
-    "merged_prs": 27,
+    "merged_prs": 30,
     "staff_working": 0,
     "staff_total": 4
   },
   "issues": [
     {
-      "number": 50,
-      "title": "미니앱 작업",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-10T11:36:48+09:00"
-    },
-    {
-      "number": 51,
-      "title": "미니앱 작업",
-      "state": "done",
-      "staff": "groq",
-      "updated_at": "2026-12-10T11:36:24+09:00"
-    },
-    {
-      "number": 46,
+      "number": 57,
       "title": "자동화 작업",
       "state": "done",
+      "staff": "openrouter",
+      "updated_at": "2026-12-10T18:19:21+09:00"
+    },
+    {
+      "number": 56,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "groq",
+      "updated_at": "2026-12-10T18:18:25+09:00"
+    },
+    {
+      "number": 58,
+      "title": "블로그 글",
+      "state": "done",
       "staff": "gemini",
-      "updated_at": "2026-12-10T11:35:17+09:00"
+      "updated_at": "2026-12-10T18:17:38+09:00"
     }
   ],
   "reports": [
+    {
+      "number": 61,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "groq",
+      "updated_at": "2026-12-10T16:57:52+09:00"
+    },
+    {
+      "number": 60,
+      "title": "자동화 작업",
+      "state": "done",
+      "staff": "openrouter",
+      "updated_at": "2026-12-10T16:57:26+09:00"
+    },
+    {
+      "number": 59,
+      "title": "블로그 글",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-10T16:55:32+09:00"
+    },
     {
       "number": 55,
       "title": "일감 정리",
       "state": "done",
       "staff": "",
       "updated_at": "2026-12-10T11:41:59+09:00"
-    },
-    {
-      "number": 54,
-      "title": "미니앱 작업",
-      "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-10T11:38:55+09:00"
-    },
-    {
-      "number": 53,
-      "title": "미니앱 작업",
-      "state": "done",
-      "staff": "groq",
-      "updated_at": "2026-12-10T11:35:10+09:00"
-    },
-    {
-      "number": 52,
-      "title": "미니앱 작업",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-10T11:33:50+09:00"
     }
   ],
   "runs": [
+    {
+      "number": 48499833803,
+      "title": "직원 작업 실행",
+      "state": "done",
+      "updated_at": "2026-12-10T16:55:16+09:00"
+    },
+    {
+      "number": 48499829581,
+      "title": "직원 작업 실행",
+      "state": "done",
+      "updated_at": "2026-12-10T16:55:15+09:00"
+    },
+    {
+      "number": 48499825711,
+      "title": "직원 작업 실행",
+      "state": "done",
+      "updated_at": "2026-12-10T16:55:13+09:00"
+    },
+    {
+      "number": 48499770120,
+      "title": "자동 출근 배분",
+      "state": "done",
+      "updated_at": "2026-12-10T16:54:51+09:00"
+    },
     {
       "number": 48457442630,
       "title": "직원 작업 실행",
@@ -110,30 +134,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-10T11:12:08+09:00"
-    },
-    {
-      "number": 48454556186,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-10T11:12:07+09:00"
-    },
-    {
-      "number": 48454522427,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-10T11:11:51+09:00"
-    },
-    {
-      "number": 48448036414,
-      "title": "직원 작업 실행",
-      "state": "fail",
-      "updated_at": "2026-12-10T10:23:55+09:00"
-    },
-    {
-      "number": 48448015345,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-10T10:23:46+09:00"
     }
   ]
 }

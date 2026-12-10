@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:39:14+09:00",
+  "updated_at": "2026-12-10T11:42:13+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -29,7 +29,7 @@
   "kpi": {
     "open_issues": 0,
     "open_prs": 0,
-    "merged_prs": 26,
+    "merged_prs": 27,
     "staff_working": 0,
     "staff_total": 4
   },
@@ -58,6 +58,13 @@
   ],
   "reports": [
     {
+      "number": 55,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "",
+      "updated_at": "2026-12-10T11:41:59+09:00"
+    },
+    {
       "number": 54,
       "title": "미니앱 작업",
       "state": "done",
@@ -77,13 +84,6 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-10T11:33:50+09:00"
-    },
-    {
-      "number": 49,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "groq",
-      "updated_at": "2026-12-10T11:14:20+09:00"
     }
   ],
   "runs": [

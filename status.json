@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:38:17+09:00",
+  "updated_at": "2026-12-10T11:39:14+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -29,7 +29,7 @@
   "kpi": {
     "open_issues": 0,
     "open_prs": 0,
-    "merged_prs": 25,
+    "merged_prs": 26,
     "staff_working": 0,
     "staff_total": 4
   },
@@ -58,6 +58,13 @@
   ],
   "reports": [
     {
+      "number": 54,
+      "title": "미니앱 작업",
+      "state": "done",
+      "staff": "",
+      "updated_at": "2026-12-10T11:38:55+09:00"
+    },
+    {
       "number": 53,
       "title": "미니앱 작업",
       "state": "done",
@@ -77,13 +84,6 @@
       "state": "done",
       "staff": "groq",
       "updated_at": "2026-12-10T11:14:20+09:00"
-    },
-    {
-      "number": 48,
-      "title": "영상·클립",
-      "state": "done",
-      "staff": "openrouter",
-      "updated_at": "2026-12-10T11:14:15+09:00"
     }
   ],
   "runs": [

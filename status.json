@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:08:52+09:00",
+  "updated_at": "2026-12-11T15:10:53+09:00",
   "staff": [
     {
       "id": "hermes",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 6,
+    "open_issues": 7,
     "open_prs": 2,
     "merged_prs": 44,
     "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 110,
+      "title": "웹 도구",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-11T15:10:38+09:00"
+    },
     {
       "number": 107,
       "title": "웹 도구",
@@ -156,9 +163,15 @@
   ],
   "runs": [
     {
-      "number": 48725990121,
+      "number": 48726258857,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T15:10:44+09:00"
+    },
+    {
+      "number": 48725990121,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T15:08:43+09:00"
     },
     {
@@ -184,18 +197,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-11T15:05:52+09:00"
-    },
-    {
-      "number": 48725279544,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T15:03:14+09:00"
-    },
-    {
-      "number": 48725211768,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T15:02:40+09:00"
     }
   ]
 }

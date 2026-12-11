@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:02:51+09:00",
+  "updated_at": "2026-12-11T15:03:15+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -35,18 +35,18 @@
   },
   "issues": [
     {
+      "number": 103,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-11T15:03:02+09:00"
+    },
+    {
       "number": 107,
       "title": "웹 도구",
       "state": "working",
       "staff": "",
       "updated_at": "2026-12-11T15:02:40+09:00"
-    },
-    {
-      "number": 103,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-11T15:02:37+09:00"
     },
     {
       "number": 104,
@@ -130,9 +130,21 @@
   ],
   "runs": [
     {
-      "number": 48725211768,
+      "number": 48725279544,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T15:03:14+09:00"
+    },
+    {
+      "number": 48725259241,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T15:03:04+09:00"
+    },
+    {
+      "number": 48725211768,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T15:02:40+09:00"
     },
     {

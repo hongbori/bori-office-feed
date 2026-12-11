@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:32:57+09:00",
+  "updated_at": "2026-12-11T10:58:54+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -11,7 +11,7 @@
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #70 작업 중"
+      "detail": "이슈 #83 작업 중"
     },
     {
       "id": "groq",
@@ -27,13 +27,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 7,
+    "open_issues": 8,
     "open_prs": 6,
     "merged_prs": 33,
     "staff_working": 4,
     "staff_total": 4
   },
   "issues": [
+    {
+      "number": 83,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-11T10:58:41+09:00"
+    },
     {
       "number": 80,
       "title": "웹 도구",
@@ -179,9 +186,27 @@
   ],
   "runs": [
     {
-      "number": 48691021924,
+      "number": 48694469221,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T10:58:45+09:00"
+    },
+    {
+      "number": 48694465429,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T10:58:43+09:00"
+    },
+    {
+      "number": 48694465298,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T10:58:43+09:00"
+    },
+    {
+      "number": 48691021924,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T10:32:48+09:00"
     },
     {
@@ -207,12 +232,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-11T10:30:58+09:00"
-    },
-    {
-      "number": 48690763375,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T10:30:55+09:00"
     }
   ]
 }

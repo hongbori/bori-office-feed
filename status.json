@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:21:32+09:00",
+  "updated_at": "2026-12-11T15:25:58+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -17,7 +17,7 @@
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #105 팩트·전략 작업 중"
+      "detail": "이슈 #107 팩트·전략 작업 중"
     },
     {
       "id": "groq",
@@ -39,27 +39,13 @@
     }
   ],
   "kpi": {
-    "open_issues": 8,
+    "open_issues": 6,
     "open_prs": 2,
     "merged_prs": 44,
     "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 105,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-11T15:21:18+09:00"
-    },
-    {
-      "number": 112,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-11T15:20:42+09:00"
-    },
     {
       "number": 107,
       "title": "웹 도구",
@@ -103,25 +89,25 @@
       "updated_at": "2026-12-11T08:53:04+09:00"
     },
     {
+      "number": 105,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "",
+      "updated_at": "2026-12-11T15:25:46+09:00"
+    },
+    {
+      "number": 112,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "",
+      "updated_at": "2026-12-11T15:25:42+09:00"
+    },
+    {
       "number": 110,
       "title": "웹 도구",
       "state": "done",
       "staff": "",
       "updated_at": "2026-12-11T15:15:22+09:00"
-    },
-    {
-      "number": 102,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-11T14:51:18+09:00"
-    },
-    {
-      "number": 101,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-11T14:51:14+09:00"
     }
   ],
   "reports": [
@@ -170,9 +156,15 @@
   ],
   "runs": [
     {
-      "number": 48727643146,
+      "number": 48728224764,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T15:25:48+09:00"
+    },
+    {
+      "number": 48727643146,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T15:21:22+09:00"
     },
     {
@@ -186,12 +178,6 @@
       "title": "자동 실행 · 이슈 #105",
       "state": "done",
       "updated_at": "2026-12-11T15:15:25+09:00"
-    },
-    {
-      "number": 48726605405,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T15:13:22+09:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:58:22+09:00",
+  "updated_at": "2026-12-11T14:59:44+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -27,13 +27,27 @@
     }
   ],
   "kpi": {
-    "open_issues": 4,
+    "open_issues": 5,
     "open_prs": 1,
     "merged_prs": 44,
     "staff_working": 2,
     "staff_total": 4
   },
   "issues": [
+    {
+      "number": 107,
+      "title": "웹 도구",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-11T14:59:26+09:00"
+    },
+    {
+      "number": 103,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-11T14:59:22+09:00"
+    },
     {
       "number": 104,
       "title": "일감 정리",
@@ -47,13 +61,6 @@
       "state": "working",
       "staff": "",
       "updated_at": "2026-12-11T14:57:37+09:00"
-    },
-    {
-      "number": 103,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-11T14:54:00+09:00"
     },
     {
       "number": 70,
@@ -123,9 +130,15 @@
   ],
   "runs": [
     {
-      "number": 48724639316,
+      "number": 48724798218,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T14:59:33+09:00"
+    },
+    {
+      "number": 48724639316,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T14:58:10+09:00"
     },
     {
@@ -139,18 +152,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T14:57:43+09:00"
-    },
-    {
-      "number": 48724578735,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T14:57:39+09:00"
-    },
-    {
-      "number": 48724156271,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T14:54:12+09:00"
     }
   ]
 }

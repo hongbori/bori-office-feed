@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T16:45:09+09:00",
+  "updated_at": "2026-12-11T19:44:14+09:00",
   "staff": [
     {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #116 작업 중"
+      "detail": "이슈 #114 작업 중"
     },
     {
       "id": "aside",
@@ -39,7 +39,7 @@
     }
   ],
   "kpi": {
-    "open_issues": 9,
+    "open_issues": 6,
     "open_prs": 2,
     "merged_prs": 44,
     "staff_working": 3,
@@ -47,32 +47,11 @@
   },
   "issues": [
     {
-      "number": 117,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-11T16:38:21+09:00"
-    },
-    {
-      "number": 116,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "gemini",
-      "updated_at": "2026-12-11T16:06:11+09:00"
-    },
-    {
       "number": 111,
       "title": "일감 정리",
       "state": "working",
       "staff": "",
-      "updated_at": "2026-12-11T15:55:02+09:00"
-    },
-    {
-      "number": 115,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "gemini",
-      "updated_at": "2026-12-11T15:51:08+09:00"
+      "updated_at": "2026-12-11T19:44:02+09:00"
     },
     {
       "number": 114,
@@ -110,25 +89,25 @@
       "updated_at": "2026-12-11T14:58:04+09:00"
     },
     {
-      "number": 103,
-      "title": "일감 정리",
+      "number": 115,
+      "title": "블로그 글",
       "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-11T15:46:04+09:00"
+      "staff": "gemini",
+      "updated_at": "2026-12-11T19:44:01+09:00"
     },
     {
-      "number": 105,
+      "number": 116,
       "title": "일감 정리",
       "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-11T15:25:46+09:00"
+      "staff": "gemini",
+      "updated_at": "2026-12-11T19:43:57+09:00"
     },
     {
-      "number": 112,
+      "number": 117,
       "title": "일감 정리",
       "state": "done",
       "staff": "",
-      "updated_at": "2026-12-11T15:25:42+09:00"
+      "updated_at": "2026-12-11T19:43:52+09:00"
     }
   ],
   "reports": [
@@ -177,9 +156,21 @@
   ],
   "runs": [
     {
-      "number": 48738881970,
+      "number": 48766457608,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T19:44:05+09:00"
+    },
+    {
+      "number": 48766453488,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T19:44:03+09:00"
+    },
+    {
+      "number": 48738881970,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T16:44:57+09:00"
     },
     {
@@ -205,18 +196,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T16:06:17+09:00"
-    },
-    {
-      "number": 48732061198,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T15:55:05+09:00"
-    },
-    {
-      "number": 48731586681,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T15:51:23+09:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:10:03+09:00",
+  "updated_at": "2026-12-12T07:10:54+09:00",
   "staff": [
     {
       "id": "aside",
@@ -9,9 +9,9 @@
     },
     {
       "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #114 작업 중"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "groq",
@@ -33,26 +33,19 @@
     },
     {
       "id": "bori",
-      "status": "working",
-      "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "새 일감 살피는 중"
     }
   ],
   "kpi": {
-    "open_issues": 4,
-    "open_prs": 1,
-    "merged_prs": 46,
-    "staff_working": 3,
+    "open_issues": 3,
+    "open_prs": 0,
+    "merged_prs": 47,
+    "staff_working": 1,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 114,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-12T07:09:47+09:00"
-    },
     {
       "number": 111,
       "title": "일감 정리",
@@ -75,6 +68,13 @@
       "updated_at": "2026-12-11T15:16:42+09:00"
     },
     {
+      "number": 114,
+      "title": "블로그 글",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T07:10:40+09:00"
+    },
+    {
       "number": 108,
       "title": "웹 도구",
       "state": "done",
@@ -87,20 +87,13 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-12T07:09:15+09:00"
-    },
-    {
-      "number": 115,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-11T19:44:01+09:00"
     }
   ],
   "reports": [
     {
       "number": 118,
       "title": "블로그 글",
-      "state": "review",
+      "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-12T07:09:44+09:00"
     },
@@ -124,20 +117,19 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-11T14:04:46+09:00"
-    },
-    {
-      "number": 90,
-      "title": "영상·클립",
-      "state": "done",
-      "staff": "openrouter",
-      "updated_at": "2026-12-11T11:52:39+09:00"
     }
   ],
   "runs": [
     {
-      "number": 48886320300,
+      "number": 48886462711,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-12T07:10:43+09:00"
+    },
+    {
+      "number": 48886320300,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-12T07:09:53+09:00"
     },
     {

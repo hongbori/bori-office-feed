@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:05:07+09:00",
+  "updated_at": "2026-12-11T14:06:09+09:00",
   "staff": [
     {
       "id": "groq",
@@ -27,13 +27,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 13,
+    "open_issues": 14,
     "open_prs": 10,
     "merged_prs": 34,
     "staff_working": 4,
     "staff_total": 4
   },
   "issues": [
+    {
+      "number": 97,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-11T14:06:04+09:00"
+    },
     {
       "number": 95,
       "title": "자동화 작업",
@@ -235,9 +242,15 @@
   ],
   "runs": [
     {
-      "number": 48717975709,
+      "number": 48718096118,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T14:05:55+09:00"
+    },
+    {
+      "number": 48717975709,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T14:04:56+09:00"
     },
     {
@@ -263,12 +276,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T14:01:34+09:00"
-    },
-    {
-      "number": 48717317210,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T13:59:36+09:00"
     }
   ]
 }

@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-11T15:10:53+09:00",
+  "updated_at": "2026-12-11T15:13:31+09:00",
   "staff": [
-    {
-      "id": "hermes",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #103 처리 중"
-    },
     {
       "id": "gemini",
       "status": "working",
@@ -17,7 +11,13 @@
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #107 팩트·전략 작업 중"
+      "detail": "이슈 #105 팩트·전략 작업 중"
+    },
+    {
+      "id": "hermes",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #111 처리 중"
     },
     {
       "id": "groq",
@@ -39,7 +39,7 @@
     }
   ],
   "kpi": {
-    "open_issues": 7,
+    "open_issues": 8,
     "open_prs": 2,
     "merged_prs": 44,
     "staff_working": 4,
@@ -47,11 +47,25 @@
   },
   "issues": [
     {
+      "number": 111,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "hermes",
+      "updated_at": "2026-12-11T15:13:22+09:00"
+    },
+    {
+      "number": 105,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-11T15:13:21+09:00"
+    },
+    {
       "number": 110,
       "title": "웹 도구",
       "state": "working",
       "staff": "",
-      "updated_at": "2026-12-11T15:10:38+09:00"
+      "updated_at": "2026-12-11T15:11:06+09:00"
     },
     {
       "number": 107,
@@ -80,13 +94,6 @@
       "state": "review",
       "staff": "gemini",
       "updated_at": "2026-12-11T14:58:04+09:00"
-    },
-    {
-      "number": 105,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-11T14:57:37+09:00"
     },
     {
       "number": 70,
@@ -163,9 +170,15 @@
   ],
   "runs": [
     {
-      "number": 48726258857,
+      "number": 48726605405,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T15:13:22+09:00"
+    },
+    {
+      "number": 48726258857,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T15:10:44+09:00"
     },
     {
@@ -191,12 +204,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T15:05:55+09:00"
-    },
-    {
-      "number": 48725618763,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T15:05:52+09:00"
     }
   ]
 }

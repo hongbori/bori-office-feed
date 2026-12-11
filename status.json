@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:59:52+09:00",
+  "updated_at": "2026-12-11T14:01:35+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -27,13 +27,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 11,
+    "open_issues": 12,
     "open_prs": 9,
     "merged_prs": 34,
     "staff_working": 4,
     "staff_total": 4
   },
   "issues": [
+    {
+      "number": 94,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-11T14:01:20+09:00"
+    },
     {
       "number": 93,
       "title": "일감 정리",
@@ -221,9 +228,21 @@
   ],
   "runs": [
     {
-      "number": 48717317210,
+      "number": 48717572102,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T14:01:34+09:00"
+    },
+    {
+      "number": 48717555470,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T14:01:25+09:00"
+    },
+    {
+      "number": 48717317210,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T13:59:36+09:00"
     },
     {
@@ -237,18 +256,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T13:48:47+09:00"
-    },
-    {
-      "number": 48713897867,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T13:31:39+09:00"
-    },
-    {
-      "number": 48713601683,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T13:29:26+09:00"
     }
   ]
 }

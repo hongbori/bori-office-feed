@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:50:45+09:00",
+  "updated_at": "2026-12-11T11:51:05+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -11,13 +11,13 @@
       "id": "groq",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #80 작업 중"
+      "detail": "이슈 #87 작업 중"
     },
     {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #70 작업 중"
+      "detail": "이슈 #86 작업 중"
     },
     {
       "id": "bori",
@@ -27,13 +27,27 @@
     }
   ],
   "kpi": {
-    "open_issues": 9,
+    "open_issues": 11,
     "open_prs": 7,
     "merged_prs": 33,
     "staff_working": 4,
     "staff_total": 4
   },
   "issues": [
+    {
+      "number": 87,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "groq",
+      "updated_at": "2026-12-11T11:50:46+09:00"
+    },
+    {
+      "number": 86,
+      "title": "자동화 작업",
+      "state": "working",
+      "staff": "gemini",
+      "updated_at": "2026-12-11T11:50:44+09:00"
+    },
     {
       "number": 85,
       "title": "영상·클립",
@@ -200,15 +214,39 @@
   ],
   "runs": [
     {
-      "number": 48701273146,
+      "number": 48701318561,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T11:50:56+09:00"
+    },
+    {
+      "number": 48701306472,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T11:50:51+09:00"
+    },
+    {
+      "number": 48701303425,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T11:50:49+09:00"
+    },
+    {
+      "number": 48701300390,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T11:50:48+09:00"
+    },
+    {
+      "number": 48701273146,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T11:50:35+09:00"
     },
     {
       "number": 48701268909,
       "title": "자동 출근 배분",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-11T11:50:34+09:00"
     },
     {
@@ -222,30 +260,6 @@
       "title": "자동 실행",
       "state": "fail",
       "updated_at": "2026-12-11T10:59:05+09:00"
-    },
-    {
-      "number": 48694469221,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T10:58:45+09:00"
-    },
-    {
-      "number": 48694465298,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T10:58:43+09:00"
-    },
-    {
-      "number": 48691021924,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T10:32:48+09:00"
-    },
-    {
-      "number": 48691013001,
-      "title": "자동 실행 · 이슈 #80",
-      "state": "fail",
-      "updated_at": "2026-12-11T10:32:44+09:00"
     }
   ]
 }

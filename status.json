@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:09:27+09:00",
+  "updated_at": "2026-12-12T07:09:42+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -47,18 +47,18 @@
   },
   "issues": [
     {
+      "number": 114,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T07:09:29+09:00"
+    },
+    {
       "number": 111,
       "title": "일감 정리",
       "state": "working",
       "staff": "",
       "updated_at": "2026-12-11T19:44:02+09:00"
-    },
-    {
-      "number": 114,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-11T15:51:03+09:00"
     },
     {
       "number": 113,
@@ -142,10 +142,16 @@
   ],
   "runs": [
     {
-      "number": 48886226702,
+      "number": 48886266125,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-12T07:09:18+09:00"
+      "updated_at": "2026-12-12T07:09:33+09:00"
+    },
+    {
+      "number": 48886261226,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T07:09:31+09:00"
     },
     {
       "number": 48792823717,
@@ -176,12 +182,6 @@
       "title": "자동 출근 배분",
       "state": "done",
       "updated_at": "2026-12-11T16:44:47+09:00"
-    },
-    {
-      "number": 48736687914,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T16:29:06+09:00"
     }
   ]
 }

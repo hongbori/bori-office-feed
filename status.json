@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:47:15+09:00",
+  "updated_at": "2026-12-11T14:51:35+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -27,27 +27,13 @@
     }
   ],
   "kpi": {
-    "open_issues": 3,
+    "open_issues": 1,
     "open_prs": 0,
     "merged_prs": 44,
     "staff_working": 1,
     "staff_total": 4
   },
   "issues": [
-    {
-      "number": 102,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-11T14:47:00+09:00"
-    },
-    {
-      "number": 101,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-11T14:45:06+09:00"
-    },
     {
       "number": 70,
       "title": "자동화 작업",
@@ -56,25 +42,25 @@
       "updated_at": "2026-12-11T08:53:04+09:00"
     },
     {
+      "number": 102,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "",
+      "updated_at": "2026-12-11T14:51:18+09:00"
+    },
+    {
+      "number": 101,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "",
+      "updated_at": "2026-12-11T14:51:14+09:00"
+    },
+    {
       "number": 100,
       "title": "일감 정리",
       "state": "done",
       "staff": "",
       "updated_at": "2026-12-11T14:20:26+09:00"
-    },
-    {
-      "number": 98,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-11T14:13:15+09:00"
-    },
-    {
-      "number": 97,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-11T14:13:12+09:00"
     }
   ],
   "reports": [
@@ -109,9 +95,15 @@
   ],
   "runs": [
     {
-      "number": 48723271483,
+      "number": 48723801477,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T14:51:21+09:00"
+    },
+    {
+      "number": 48723271483,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T14:47:06+09:00"
     },
     {
@@ -131,12 +123,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T14:20:29+09:00"
-    },
-    {
-      "number": 48719657279,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T14:18:16+09:00"
     }
   ]
 }

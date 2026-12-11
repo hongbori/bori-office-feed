@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T13:29:36+09:00",
+  "updated_at": "2026-12-11T13:31:48+09:00",
   "staff": [
     {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #91 작업 중"
+      "detail": "이슈 #70 작업 중"
     },
     {
       "id": "groq",
@@ -27,20 +27,13 @@
     }
   ],
   "kpi": {
-    "open_issues": 11,
+    "open_issues": 10,
     "open_prs": 9,
     "merged_prs": 34,
     "staff_working": 4,
     "staff_total": 4
   },
   "issues": [
-    {
-      "number": 91,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "gemini",
-      "updated_at": "2026-12-11T13:29:19+09:00"
-    },
     {
       "number": 85,
       "title": "영상·클립",
@@ -112,6 +105,13 @@
       "updated_at": "2026-12-11T08:53:04+09:00"
     },
     {
+      "number": 91,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-11T13:31:36+09:00"
+    },
+    {
       "number": 83,
       "title": "일감 정리",
       "state": "done",
@@ -124,13 +124,6 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-11T10:03:51+09:00"
-    },
-    {
-      "number": 62,
-      "title": "자동화 작업",
-      "state": "done",
-      "staff": "groq",
-      "updated_at": "2026-12-11T07:01:23+09:00"
     }
   ],
   "reports": [
@@ -221,9 +214,15 @@
   ],
   "runs": [
     {
-      "number": 48713601683,
+      "number": 48713897867,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T13:31:39+09:00"
+    },
+    {
+      "number": 48713601683,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T13:29:26+09:00"
     },
     {
@@ -261,12 +260,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-11T11:50:51+09:00"
-    },
-    {
-      "number": 48701303425,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T11:50:49+09:00"
     }
   ]
 }

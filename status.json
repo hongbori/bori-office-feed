@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:36:35+09:00",
+  "updated_at": "2026-12-11T15:40:35+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -17,7 +17,7 @@
       "id": "hermes",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #103 처리 중"
+      "detail": "이슈 #111 처리 중"
     },
     {
       "id": "groq",
@@ -50,8 +50,8 @@
       "number": 103,
       "title": "일감 정리",
       "state": "working",
-      "staff": "hermes",
-      "updated_at": "2026-12-11T15:36:18+09:00"
+      "staff": "",
+      "updated_at": "2026-12-11T15:40:22+09:00"
     },
     {
       "number": 111,
@@ -156,9 +156,15 @@
   ],
   "runs": [
     {
-      "number": 48729630167,
+      "number": 48730142769,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T15:40:24+09:00"
+    },
+    {
+      "number": 48729630167,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T15:36:25+09:00"
     },
     {
@@ -178,12 +184,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T15:21:22+09:00"
-    },
-    {
-      "number": 48727570157,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T15:20:49+09:00"
     }
   ]
 }

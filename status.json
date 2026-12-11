@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:06:29+09:00",
+  "updated_at": "2026-12-11T16:28:27+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 8,
+    "open_issues": 9,
     "open_prs": 2,
     "merged_prs": 44,
     "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 117,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-11T16:28:14+09:00"
+    },
     {
       "number": 116,
       "title": "일감 정리",
@@ -170,9 +177,15 @@
   ],
   "runs": [
     {
-      "number": 48733582996,
+      "number": 48736578523,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T16:28:17+09:00"
+    },
+    {
+      "number": 48733582996,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T16:06:17+09:00"
     },
     {

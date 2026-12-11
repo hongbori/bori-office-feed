@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T15:55:17+09:00",
+  "updated_at": "2026-12-11T16:06:29+09:00",
   "staff": [
     {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #115 작업 중"
+      "detail": "이슈 #116 작업 중"
     },
     {
       "id": "aside",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 7,
+    "open_issues": 8,
     "open_prs": 2,
     "merged_prs": 44,
     "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 116,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "gemini",
+      "updated_at": "2026-12-11T16:06:11+09:00"
+    },
     {
       "number": 111,
       "title": "일감 정리",
@@ -163,9 +170,15 @@
   ],
   "runs": [
     {
-      "number": 48732061198,
+      "number": 48733582996,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T16:06:17+09:00"
+    },
+    {
+      "number": 48732061198,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T15:55:05+09:00"
     },
     {

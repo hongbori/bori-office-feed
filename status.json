@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:04:52+09:00",
+  "updated_at": "2026-12-11T14:05:07+09:00",
   "staff": [
     {
       "id": "groq",
@@ -235,6 +235,12 @@
   ],
   "runs": [
     {
+      "number": 48717975709,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T14:04:56+09:00"
+    },
+    {
       "number": 48717962615,
       "title": "자동 실행",
       "state": "fail",
@@ -243,13 +249,13 @@
     {
       "number": 48717946385,
       "title": "자동 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-11T14:04:41+09:00"
     },
     {
       "number": 48717923960,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-11T14:04:30+09:00"
     },
     {
@@ -263,12 +269,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T13:59:36+09:00"
-    },
-    {
-      "number": 48716371562,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T13:51:44+09:00"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T15:25:58+09:00",
+  "updated_at": "2026-12-11T15:32:31+09:00",
   "staff": [
     {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #70 작업 중"
+      "detail": "이슈 #108 작업 중"
     },
     {
       "id": "hermes",
@@ -17,7 +17,7 @@
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #107 팩트·전략 작업 중"
+      "detail": "이슈 #113 팩트·전략 작업 중"
     },
     {
       "id": "groq",
@@ -46,6 +46,13 @@
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 113,
+      "title": "영상·클립",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-11T15:32:16+09:00"
+    },
     {
       "number": 107,
       "title": "웹 도구",
@@ -80,13 +87,6 @@
       "state": "review",
       "staff": "gemini",
       "updated_at": "2026-12-11T14:58:04+09:00"
-    },
-    {
-      "number": 70,
-      "title": "자동화 작업",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-11T08:53:04+09:00"
     },
     {
       "number": 105,
@@ -156,9 +156,21 @@
   ],
   "runs": [
     {
-      "number": 48728224764,
+      "number": 48729116367,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T15:32:30+09:00"
+    },
+    {
+      "number": 48729098916,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-11T15:32:22+09:00"
+    },
+    {
+      "number": 48728224764,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T15:25:48+09:00"
     },
     {
@@ -172,12 +184,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-11T15:20:49+09:00"
-    },
-    {
-      "number": 48726872541,
-      "title": "자동 실행 · 이슈 #105",
-      "state": "done",
-      "updated_at": "2026-12-11T15:15:25+09:00"
     }
   ]
 }

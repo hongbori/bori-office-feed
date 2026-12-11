@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:59:44+09:00",
+  "updated_at": "2026-12-11T15:02:51+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -39,14 +39,14 @@
       "title": "웹 도구",
       "state": "working",
       "staff": "",
-      "updated_at": "2026-12-11T14:59:26+09:00"
+      "updated_at": "2026-12-11T15:02:40+09:00"
     },
     {
       "number": 103,
       "title": "일감 정리",
       "state": "working",
       "staff": "",
-      "updated_at": "2026-12-11T14:59:22+09:00"
+      "updated_at": "2026-12-11T15:02:37+09:00"
     },
     {
       "number": 104,
@@ -130,9 +130,15 @@
   ],
   "runs": [
     {
-      "number": 48724798218,
+      "number": 48725211768,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T15:02:40+09:00"
+    },
+    {
+      "number": 48724798218,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T14:59:33+09:00"
     },
     {

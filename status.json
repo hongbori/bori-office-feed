@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:51:35+09:00",
+  "updated_at": "2026-12-11T15:55:17+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -14,12 +14,6 @@
       "detail": "이슈 #113 팩트·전략 작업 중"
     },
     {
-      "id": "hermes",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #111 처리 중"
-    },
-    {
       "id": "groq",
       "status": "idle",
       "status_label": "대기",
@@ -32,6 +26,12 @@
       "detail": "지금 맡은 일감 없음"
     },
     {
+      "id": "hermes",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "PC에서 블로그 발행 · PR 검수 · 우선 응모 대기"
+    },
+    {
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
@@ -42,10 +42,17 @@
     "open_issues": 7,
     "open_prs": 2,
     "merged_prs": 44,
-    "staff_working": 4,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 111,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-11T15:55:02+09:00"
+    },
     {
       "number": 115,
       "title": "블로그 글",
@@ -59,13 +66,6 @@
       "state": "review",
       "staff": "gemini",
       "updated_at": "2026-12-11T15:51:03+09:00"
-    },
-    {
-      "number": 111,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "hermes",
-      "updated_at": "2026-12-11T15:46:07+09:00"
     },
     {
       "number": 113,
@@ -163,9 +163,15 @@
   ],
   "runs": [
     {
-      "number": 48731586681,
+      "number": 48732061198,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-11T15:55:05+09:00"
+    },
+    {
+      "number": 48731586681,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-11T15:51:23+09:00"
     }
   ]

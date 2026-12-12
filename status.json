@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-12T19:46:09+09:00",
+  "updated_at": "2026-12-12T19:57:06+09:00",
   "staff": [
-    {
-      "id": "hermes",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #122 처리 중"
-    },
     {
       "id": "aside",
       "status": "working",
@@ -29,7 +23,13 @@
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #129 작업 중"
+      "detail": "이슈 #135 작업 중"
+    },
+    {
+      "id": "hermes",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #136 처리 중"
     },
     {
       "id": "bori",
@@ -39,13 +39,27 @@
     }
   ],
   "kpi": {
-    "open_issues": 8,
+    "open_issues": 10,
     "open_prs": 4,
     "merged_prs": 49,
     "staff_working": 6,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 136,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "hermes",
+      "updated_at": "2026-12-12T19:56:51+09:00"
+    },
+    {
+      "number": 135,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T19:56:50+09:00"
+    },
     {
       "number": 129,
       "title": "웹 도구",
@@ -184,9 +198,33 @@
   ],
   "runs": [
     {
-      "number": 48964903418,
+      "number": 48965872481,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-12T19:56:57+09:00"
+    },
+    {
+      "number": 48965869063,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T19:56:55+09:00"
+    },
+    {
+      "number": 48965866077,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T19:56:52+09:00"
+    },
+    {
+      "number": 48965865766,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T19:56:52+09:00"
+    },
+    {
+      "number": 48964903418,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-12T19:45:58+09:00"
     },
     {
@@ -206,24 +244,6 @@
       "title": "자동 실행",
       "state": "fail",
       "updated_at": "2026-12-12T19:44:49+09:00"
-    },
-    {
-      "number": 48964788555,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-12T19:44:45+09:00"
-    },
-    {
-      "number": 48964636030,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T19:42:57+09:00"
-    },
-    {
-      "number": 48964632983,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T19:42:55+09:00"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-12T10:11:01+09:00",
+  "updated_at": "2026-12-12T10:11:21+09:00",
   "staff": [
-    {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #119 작업 중"
-    },
     {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #120 팩트·전략 작업 중"
+    },
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #119 작업 중"
     },
     {
       "id": "groq",
@@ -33,32 +33,32 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 5,
-    "open_prs": 0,
+    "open_prs": 1,
     "merged_prs": 47,
-    "staff_working": 2,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 119,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T10:11:07+09:00"
+    },
     {
       "number": 120,
       "title": "일감 정리",
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-12T10:10:45+09:00"
-    },
-    {
-      "number": 119,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-12T10:10:44+09:00"
     },
     {
       "number": 111,
@@ -105,6 +105,13 @@
   ],
   "reports": [
     {
+      "number": 121,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T10:11:02+09:00"
+    },
+    {
       "number": 118,
       "title": "블로그 글",
       "state": "done",
@@ -135,21 +142,27 @@
   ],
   "runs": [
     {
-      "number": 48911052381,
+      "number": 48911092493,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-12T10:10:52+09:00"
+      "updated_at": "2026-12-12T10:11:13+09:00"
     },
     {
-      "number": 48911044092,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-12T10:10:48+09:00"
+      "number": 48911077905,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-12T10:11:05+09:00"
+    },
+    {
+      "number": 48911052381,
+      "title": "자동 실행",
+      "state": "done",
+      "updated_at": "2026-12-12T10:10:52+09:00"
     },
     {
       "number": 48911043787,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-12T10:10:47+09:00"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:38:53+09:00",
+  "updated_at": "2026-12-13T00:39:16+09:00",
   "staff": [
     {
       "id": "aside",
@@ -35,30 +35,30 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 5건 검수 대기"
+      "detail": "초안 6건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 13,
-    "open_prs": 5,
+    "open_prs": 6,
     "merged_prs": 50,
     "staff_working": 6,
     "staff_total": 6
   },
   "issues": [
     {
+      "number": 141,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-13T00:39:03+09:00"
+    },
+    {
       "number": 142,
       "title": "일감 정리",
       "state": "review",
       "staff": "groq",
       "updated_at": "2026-12-13T00:38:38+09:00"
-    },
-    {
-      "number": 141,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-13T00:38:36+09:00"
     },
     {
       "number": 140,
@@ -161,6 +161,13 @@
   ],
   "reports": [
     {
+      "number": 143,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-13T00:38:59+09:00"
+    },
+    {
       "number": 137,
       "title": "블로그 글",
       "state": "review",
@@ -226,9 +233,21 @@
   ],
   "runs": [
     {
-      "number": 48992658619,
+      "number": 48992699582,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-13T00:39:08+09:00"
+    },
+    {
+      "number": 48992691387,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-13T00:39:03+09:00"
+    },
+    {
+      "number": 48992658619,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-13T00:38:43+09:00"
     },
     {
@@ -244,25 +263,13 @@
       "updated_at": "2026-12-13T00:38:41+09:00"
     },
     {
-      "number": 48992655131,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-13T00:38:41+09:00"
-    },
-    {
       "number": 48992654611,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-13T00:38:40+09:00"
     },
     {
       "number": 48992651090,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-13T00:38:38+09:00"
-    },
-    {
-      "number": 48992650391,
       "title": "직원 작업 실행",
       "state": "working",
       "updated_at": "2026-12-13T00:38:38+09:00"

@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-12T10:12:49+09:00",
+  "updated_at": "2026-12-12T10:13:10+09:00",
   "staff": [
-    {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #119 작업 중"
-    },
     {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #120 팩트·전략 작업 중"
+    },
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #119 작업 중"
     },
     {
       "id": "groq",
@@ -47,18 +47,18 @@
   },
   "issues": [
     {
+      "number": 119,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T10:12:57+09:00"
+    },
+    {
       "number": 120,
       "title": "일감 정리",
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-12T10:12:38+09:00"
-    },
-    {
-      "number": 119,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-12T10:12:37+09:00"
     },
     {
       "number": 111,
@@ -142,15 +142,27 @@
   ],
   "runs": [
     {
-      "number": 48911258638,
+      "number": 48911298313,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-12T10:13:02+09:00"
+    },
+    {
+      "number": 48911286067,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-12T10:12:55+09:00"
+    },
+    {
+      "number": 48911258638,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-12T10:12:41+09:00"
     },
     {
       "number": 48911255830,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-12T10:12:39+09:00"
     },
     {
@@ -176,12 +188,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-12T10:10:47+09:00"
-    },
-    {
-      "number": 48886462711,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T07:10:43+09:00"
     }
   ]
 }

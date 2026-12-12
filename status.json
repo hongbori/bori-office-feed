@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:43:07+09:00",
+  "updated_at": "2026-12-12T19:45:05+09:00",
   "staff": [
     {
       "id": "hermes",
@@ -14,16 +14,16 @@
       "detail": "이슈 #122 팩트·전략 작업 중"
     },
     {
-      "id": "openrouter",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #131 작업 중"
-    },
-    {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #129 작업 중"
+    },
+    {
+      "id": "openrouter",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #131 작업 중"
     },
     {
       "id": "groq",
@@ -35,30 +35,30 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 8,
-    "open_prs": 1,
+    "open_prs": 3,
     "merged_prs": 49,
     "staff_working": 6,
     "staff_total": 6
   },
   "issues": [
     {
-      "number": 131,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-12T19:42:53+09:00"
-    },
-    {
       "number": 130,
       "title": "일감 정리",
       "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-12T19:42:52+09:00"
+      "updated_at": "2026-12-12T19:44:50+09:00"
+    },
+    {
+      "number": 131,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-12T19:44:45+09:00"
     },
     {
       "number": 129,
@@ -126,6 +126,20 @@
   ],
   "reports": [
     {
+      "number": 133,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-12T19:44:46+09:00"
+    },
+    {
+      "number": 132,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-12T19:44:41+09:00"
+    },
+    {
       "number": 128,
       "title": "자동화 작업",
       "state": "review",
@@ -163,46 +177,34 @@
   ],
   "runs": [
     {
-      "number": 48964636030,
+      "number": 48964802237,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-12T19:42:57+09:00"
+      "updated_at": "2026-12-12T19:44:55+09:00"
     },
     {
-      "number": 48964633633,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-12T19:42:56+09:00"
+      "number": 48964794150,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-12T19:44:49+09:00"
+    },
+    {
+      "number": 48964788555,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-12T19:44:45+09:00"
+    },
+    {
+      "number": 48964636030,
+      "title": "자동 실행",
+      "state": "done",
+      "updated_at": "2026-12-12T19:42:57+09:00"
     },
     {
       "number": 48964632983,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-12T19:42:55+09:00"
-    },
-    {
-      "number": 48964631626,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-12T19:42:54+09:00"
-    },
-    {
-      "number": 48964631604,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-12T19:42:54+09:00"
-    },
-    {
-      "number": 48964629998,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-12T19:42:53+09:00"
-    },
-    {
-      "number": 48964629620,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-12T19:42:53+09:00"
     }
   ]
 }

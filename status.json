@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T11:52:13+09:00",
+  "updated_at": "2026-12-12T12:46:04+09:00",
   "staff": [
     {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #119 작업 중"
+      "detail": "이슈 #123 작업 중"
     },
     {
       "id": "hermes",
@@ -39,7 +39,7 @@
     }
   ],
   "kpi": {
-    "open_issues": 6,
+    "open_issues": 7,
     "open_prs": 1,
     "merged_prs": 47,
     "staff_working": 4,
@@ -51,7 +51,14 @@
       "title": "블로그 글",
       "state": "working",
       "staff": "hermes",
-      "updated_at": "2026-12-12T11:02:25+09:00"
+      "updated_at": "2026-12-12T12:45:51+09:00"
+    },
+    {
+      "number": 123,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T12:45:49+09:00"
     },
     {
       "number": 120,
@@ -149,9 +156,27 @@
   ],
   "runs": [
     {
-      "number": 48921737116,
+      "number": 48926943881,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-12T12:45:55+09:00"
+    },
+    {
+      "number": 48926940918,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T12:45:53+09:00"
+    },
+    {
+      "number": 48926940413,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T12:45:53+09:00"
+    },
+    {
+      "number": 48921737116,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-12T11:51:59+09:00"
     },
     {
@@ -171,30 +196,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-12T10:13:02+09:00"
-    },
-    {
-      "number": 48911286067,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-12T10:12:55+09:00"
-    },
-    {
-      "number": 48911258638,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T10:12:41+09:00"
-    },
-    {
-      "number": 48911255830,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T10:12:39+09:00"
-    },
-    {
-      "number": 48911108362,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T10:11:21+09:00"
     }
   ]
 }

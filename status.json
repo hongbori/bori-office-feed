@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-12T07:10:54+09:00",
+  "updated_at": "2026-12-12T10:11:01+09:00",
   "staff": [
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #119 작업 중"
+    },
     {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #113 팩트·전략 작업 중"
-    },
-    {
-      "id": "gemini",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "detail": "이슈 #120 팩트·전략 작업 중"
     },
     {
       "id": "groq",
@@ -39,13 +39,27 @@
     }
   ],
   "kpi": {
-    "open_issues": 3,
+    "open_issues": 5,
     "open_prs": 0,
     "merged_prs": 47,
-    "staff_working": 1,
+    "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 120,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-12T10:10:45+09:00"
+    },
+    {
+      "number": 119,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T10:10:44+09:00"
+    },
     {
       "number": 111,
       "title": "일감 정리",
@@ -121,9 +135,27 @@
   ],
   "runs": [
     {
-      "number": 48886462711,
+      "number": 48911052381,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-12T10:10:52+09:00"
+    },
+    {
+      "number": 48911044092,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T10:10:48+09:00"
+    },
+    {
+      "number": 48911043787,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T10:10:47+09:00"
+    },
+    {
+      "number": 48886462711,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-12T07:10:43+09:00"
     },
     {
@@ -131,42 +163,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-12T07:09:53+09:00"
-    },
-    {
-      "number": 48886305373,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-12T07:09:48+09:00"
-    },
-    {
-      "number": 48886266125,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T07:09:33+09:00"
-    },
-    {
-      "number": 48886261226,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T07:09:31+09:00"
-    },
-    {
-      "number": 48792823717,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T22:31:14+09:00"
-    },
-    {
-      "number": 48792784107,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-11T22:31:00+09:00"
-    },
-    {
-      "number": 48766457608,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-11T19:44:05+09:00"
     }
   ]
 }

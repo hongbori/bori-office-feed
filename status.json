@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:46:39+09:00",
+  "updated_at": "2026-12-12T13:01:56+09:00",
   "staff": [
     {
       "id": "hermes",
@@ -20,13 +20,13 @@
       "detail": "이슈 #123 작업 중"
     },
     {
-      "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "id": "openrouter",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #120 작업 중"
     },
     {
-      "id": "openrouter",
+      "id": "groq",
       "status": "idle",
       "status_label": "대기",
       "detail": "지금 맡은 일감 없음"
@@ -35,17 +35,24 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 7,
-    "open_prs": 2,
-    "merged_prs": 47,
-    "staff_working": 4,
+    "open_issues": 6,
+    "open_prs": 1,
+    "merged_prs": 48,
+    "staff_working": 5,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 120,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-12T13:01:42+09:00"
+    },
     {
       "number": 123,
       "title": "일감 정리",
@@ -61,25 +68,11 @@
       "updated_at": "2026-12-12T12:45:51+09:00"
     },
     {
-      "number": 120,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-12T11:01:37+09:00"
-    },
-    {
       "number": 113,
       "title": "영상·클립",
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-12T11:01:36+09:00"
-    },
-    {
-      "number": 119,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-12T10:12:57+09:00"
     },
     {
       "number": 111,
@@ -96,6 +89,13 @@
       "updated_at": "2026-12-11T15:16:42+09:00"
     },
     {
+      "number": 119,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-12T13:01:40+09:00"
+    },
+    {
       "number": 114,
       "title": "블로그 글",
       "state": "done",
@@ -108,13 +108,6 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-12T07:09:51+09:00"
-    },
-    {
-      "number": 104,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-12T07:09:15+09:00"
     }
   ],
   "reports": [
@@ -128,7 +121,7 @@
     {
       "number": 121,
       "title": "일감 정리",
-      "state": "review",
+      "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-12T10:11:02+09:00"
     },
@@ -152,20 +145,31 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-11T14:57:59+09:00"
-    },
-    {
-      "number": 96,
-      "title": "자동화 작업",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-11T14:04:46+09:00"
     }
   ],
   "runs": [
     {
-      "number": 48926995438,
+      "number": 48928412616,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-12T13:01:46+09:00"
+    },
+    {
+      "number": 48928410007,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T13:01:45+09:00"
+    },
+    {
+      "number": 48928409761,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-12T13:01:45+09:00"
+    },
+    {
+      "number": 48926995438,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-12T12:46:28+09:00"
     },
     {
@@ -185,24 +189,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-12T12:45:53+09:00"
-    },
-    {
-      "number": 48921737116,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T11:51:59+09:00"
-    },
-    {
-      "number": 48921718310,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-12T11:51:47+09:00"
-    },
-    {
-      "number": 48916703254,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-12T11:02:42+09:00"
     }
   ]
 }

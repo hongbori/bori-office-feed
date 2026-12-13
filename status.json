@@ -1,17 +1,11 @@
 {
-  "updated_at": "2026-12-13T18:41:48+09:00",
+  "updated_at": "2026-12-13T18:59:28+09:00",
   "staff": [
     {
       "id": "openrouter",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #127 작업 중"
-    },
-    {
-      "id": "hermes",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #170 처리 중"
     },
     {
       "id": "gemini",
@@ -24,6 +18,12 @@
       "status": "idle",
       "status_label": "대기",
       "detail": "지금 맡은 일감 없음"
+    },
+    {
+      "id": "hermes",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "PC에서 블로그 발행 · PR 검수 · 우선 응모 대기"
     },
     {
       "id": "aside",
@@ -42,7 +42,7 @@
     "open_issues": 5,
     "open_prs": 0,
     "merged_prs": 64,
-    "staff_working": 2,
+    "staff_working": 1,
     "staff_total": 6
   },
   "issues": [
@@ -50,15 +50,15 @@
       "number": 170,
       "title": "일감 정리",
       "state": "working",
-      "staff": "hermes",
-      "updated_at": "2026-12-13T18:39:16+09:00"
+      "staff": "",
+      "updated_at": "2026-12-13T18:59:14+09:00"
     },
     {
       "number": 165,
       "title": "블로그 글",
       "state": "working",
-      "staff": "hermes",
-      "updated_at": "2026-12-13T17:51:02+09:00"
+      "staff": "",
+      "updated_at": "2026-12-13T18:59:12+09:00"
     },
     {
       "number": 136,
@@ -135,9 +135,15 @@
   ],
   "runs": [
     {
-      "number": 49094058504,
+      "number": 49095659248,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-13T18:59:19+09:00"
+    },
+    {
+      "number": 49094058504,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-13T18:41:40+09:00"
     },
     {
@@ -157,18 +163,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-13T18:39:43+09:00"
-    },
-    {
-      "number": 49093837120,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T18:39:22+09:00"
-    },
-    {
-      "number": 49093470323,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T18:35:20+09:00"
     }
   ]
 }

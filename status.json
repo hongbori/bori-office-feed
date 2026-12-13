@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:46:00+09:00",
+  "updated_at": "2026-12-14T08:46:14+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -51,7 +51,7 @@
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-14T08:45:48+09:00"
+      "updated_at": "2026-12-14T08:46:01+09:00"
     },
     {
       "number": 170,
@@ -160,12 +160,6 @@
       "title": "자동 실행",
       "state": "working",
       "updated_at": "2026-12-14T08:45:58+09:00"
-    },
-    {
-      "number": 49180691955,
-      "title": "자동 실행",
-      "state": "working",
-      "updated_at": "2026-12-14T08:45:51+09:00"
     }
   ]
 }

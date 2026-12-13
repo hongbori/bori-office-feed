@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:51:46+09:00",
+  "updated_at": "2026-12-13T15:52:54+09:00",
   "staff": [
     {
       "id": "aside",
@@ -20,39 +20,32 @@
       "detail": "이슈 #130 작업 중"
     },
     {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #135 작업 중"
+    },
+    {
       "id": "hermes",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #154 처리 중"
     },
     {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #159 작업 중"
-    },
-    {
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 5건 검수 대기"
+      "detail": "초안 4건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 11,
-    "open_prs": 5,
-    "merged_prs": 58,
+    "open_issues": 10,
+    "open_prs": 4,
+    "merged_prs": 59,
     "staff_working": 6,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 159,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-13T15:51:19+09:00"
-    },
     {
       "number": 160,
       "title": "일감 정리",
@@ -124,6 +117,13 @@
       "updated_at": "2026-12-12T11:01:36+09:00"
     },
     {
+      "number": 159,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-13T15:52:42+09:00"
+    },
+    {
       "number": 156,
       "title": "일감 정리",
       "state": "done",
@@ -136,23 +136,9 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-13T15:08:04+09:00"
-    },
-    {
-      "number": 152,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-13T12:04:55+09:00"
     }
   ],
   "reports": [
-    {
-      "number": 161,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-13T15:51:15+09:00"
-    },
     {
       "number": 134,
       "title": "웹 도구",
@@ -182,6 +168,13 @@
       "updated_at": "2026-12-12T17:39:13+09:00"
     },
     {
+      "number": 161,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-13T15:51:15+09:00"
+    },
+    {
       "number": 158,
       "title": "일감 정리",
       "state": "done",
@@ -201,20 +194,19 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-13T11:59:33+09:00"
-    },
-    {
-      "number": 151,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "openrouter",
-      "updated_at": "2026-12-13T02:53:35+09:00"
     }
   ],
   "runs": [
     {
-      "number": 49078777363,
+      "number": 49078879428,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-13T15:52:44+09:00"
+    },
+    {
+      "number": 49078777363,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-13T15:51:31+09:00"
     },
     {
@@ -246,12 +238,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-13T15:50:44+09:00"
-    },
-    {
-      "number": 49075160977,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T15:08:53+09:00"
     }
   ]
 }

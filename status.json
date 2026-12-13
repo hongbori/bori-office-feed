@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:46:14+09:00",
+  "updated_at": "2026-12-14T08:54:16+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -33,16 +33,16 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 8,
-    "open_prs": 0,
+    "open_prs": 1,
     "merged_prs": 70,
-    "staff_working": 3,
+    "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
@@ -126,6 +126,13 @@
   ],
   "reports": [
     {
+      "number": 192,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "",
+      "updated_at": "2026-12-14T08:54:02+09:00"
+    },
+    {
       "number": 190,
       "title": "기획·분석",
       "state": "done",
@@ -156,9 +163,15 @@
   ],
   "runs": [
     {
+      "number": 49181518318,
+      "title": "자동 실행 · 이슈 #117",
+      "state": "working",
+      "updated_at": "2026-12-14T08:54:07+09:00"
+    },
+    {
       "number": 49180704090,
       "title": "자동 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T08:45:58+09:00"
     }
   ]

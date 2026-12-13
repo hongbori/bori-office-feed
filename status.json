@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:44:07+09:00",
+  "updated_at": "2026-12-14T07:44:20+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -142,16 +142,16 @@
   ],
   "runs": [
     {
+      "number": 49174272533,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T07:44:07+09:00"
+    },
+    {
       "number": 49174261718,
       "title": "자동 실행",
       "state": "fail",
       "updated_at": "2026-12-14T07:44:01+09:00"
-    },
-    {
-      "number": 49174254073,
-      "title": "자동 실행",
-      "state": "working",
-      "updated_at": "2026-12-14T07:43:56+09:00"
     },
     {
       "number": 49174178148,

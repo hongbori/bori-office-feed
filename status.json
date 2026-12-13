@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:42:54+09:00",
+  "updated_at": "2026-12-14T07:43:22+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -33,32 +33,32 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 6,
-    "open_prs": 0,
+    "open_prs": 1,
     "merged_prs": 64,
-    "staff_working": 2,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 173,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T07:43:07+09:00"
+    },
     {
       "number": 174,
       "title": "블로그 글",
       "state": "review",
       "staff": "openrouter",
       "updated_at": "2026-12-14T07:42:39+09:00"
-    },
-    {
-      "number": 173,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T07:42:38+09:00"
     },
     {
       "number": 170,
@@ -112,6 +112,13 @@
   ],
   "reports": [
     {
+      "number": 175,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T07:43:03+09:00"
+    },
+    {
       "number": 172,
       "title": "일감 정리",
       "state": "done",
@@ -142,9 +149,21 @@
   ],
   "runs": [
     {
-      "number": 49174132884,
+      "number": 49174178148,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T07:43:11+09:00"
+    },
+    {
+      "number": 49174169818,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-14T07:43:06+09:00"
+    },
+    {
+      "number": 49174132884,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T07:42:45+09:00"
     },
     {
@@ -162,7 +181,7 @@
     {
       "number": 49174127385,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T07:42:41+09:00"
     },
     {
@@ -176,18 +195,6 @@
       "title": "자동 출근 배분",
       "state": "done",
       "updated_at": "2026-12-13T22:14:31+09:00"
-    },
-    {
-      "number": 49098430809,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T19:28:55+09:00"
-    },
-    {
-      "number": 49096156349,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T19:04:22+09:00"
     }
   ]
 }

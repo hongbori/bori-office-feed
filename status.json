@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-13T15:53:20+09:00",
+  "updated_at": "2026-12-13T15:58:52+09:00",
   "staff": [
     {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #122 팩트·전략 작업 중"
+    },
+    {
+      "id": "openrouter",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #131 작업 중"
     },
     {
       "id": "groq",
@@ -26,33 +32,20 @@
       "detail": "이슈 #154 처리 중"
     },
     {
-      "id": "openrouter",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #160 작업 중"
-    },
-    {
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 5건 검수 대기"
+      "detail": "초안 4건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 10,
-    "open_prs": 5,
-    "merged_prs": 59,
+    "open_issues": 9,
+    "open_prs": 4,
+    "merged_prs": 60,
     "staff_working": 6,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 160,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-13T15:53:03+09:00"
-    },
     {
       "number": 154,
       "title": "일감 정리",
@@ -117,6 +110,13 @@
       "updated_at": "2026-12-12T11:01:36+09:00"
     },
     {
+      "number": 160,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "openrouter",
+      "updated_at": "2026-12-13T15:58:40+09:00"
+    },
+    {
       "number": 159,
       "title": "일감 정리",
       "state": "done",
@@ -129,23 +129,9 @@
       "state": "done",
       "staff": "openrouter",
       "updated_at": "2026-12-13T15:08:51+09:00"
-    },
-    {
-      "number": 155,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-13T15:08:04+09:00"
     }
   ],
   "reports": [
-    {
-      "number": 162,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-13T15:52:59+09:00"
-    },
     {
       "number": 134,
       "title": "웹 도구",
@@ -175,6 +161,13 @@
       "updated_at": "2026-12-12T17:39:13+09:00"
     },
     {
+      "number": 162,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "openrouter",
+      "updated_at": "2026-12-13T15:52:59+09:00"
+    },
+    {
       "number": 161,
       "title": "일감 정리",
       "state": "done",
@@ -194,20 +187,19 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-13T15:07:07+09:00"
-    },
-    {
-      "number": 153,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-13T11:59:33+09:00"
     }
   ],
   "runs": [
     {
-      "number": 49078913816,
+      "number": 49079380640,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-13T15:58:42+09:00"
+    },
+    {
+      "number": 49078913816,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-13T15:53:08+09:00"
     },
     {

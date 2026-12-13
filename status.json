@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:57:59+09:00",
+  "updated_at": "2026-12-14T08:59:07+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -33,16 +33,16 @@
     },
     {
       "id": "bori",
-      "status": "working",
-      "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "새 일감 살피는 중"
     }
   ],
   "kpi": {
     "open_issues": 8,
-    "open_prs": 1,
-    "merged_prs": 70,
-    "staff_working": 4,
+    "open_prs": 0,
+    "merged_prs": 71,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
@@ -128,7 +128,7 @@
     {
       "number": 192,
       "title": "블로그 글",
-      "state": "review",
+      "state": "done",
       "staff": "",
       "updated_at": "2026-12-14T08:54:02+09:00"
     },
@@ -152,20 +152,19 @@
       "state": "done",
       "staff": "openrouter",
       "updated_at": "2026-12-14T08:04:42+09:00"
-    },
-    {
-      "number": 184,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T08:03:52+09:00"
     }
   ],
   "runs": [
     {
-      "number": 49181879740,
+      "number": 49181982215,
       "title": "자동 실행 · 이슈 #117",
       "state": "working",
+      "updated_at": "2026-12-14T08:58:53+09:00"
+    },
+    {
+      "number": 49181879740,
+      "title": "자동 실행 · 이슈 #117",
+      "state": "done",
       "updated_at": "2026-12-14T08:57:49+09:00"
     },
     {

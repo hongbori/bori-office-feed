@@ -1,17 +1,11 @@
 {
-  "updated_at": "2026-12-14T08:04:27+09:00",
+  "updated_at": "2026-12-14T08:04:59+09:00",
   "staff": [
     {
       "id": "hermes",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #179 처리 중"
-    },
-    {
-      "id": "openrouter",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #181 작업 중"
     },
     {
       "id": "aside",
@@ -32,20 +26,33 @@
       "detail": "이슈 #182 작업 중"
     },
     {
+      "id": "openrouter",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #181 작업 중"
+    },
+    {
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 10,
-    "open_prs": 2,
+    "open_prs": 3,
     "merged_prs": 66,
     "staff_working": 6,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 181,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-14T08:04:46+09:00"
+    },
     {
       "number": 182,
       "title": "블로그 글",
@@ -66,13 +73,6 @@
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-14T08:03:30+09:00"
-    },
-    {
-      "number": 181,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-14T08:03:27+09:00"
     },
     {
       "number": 179,
@@ -140,6 +140,13 @@
   ],
   "reports": [
     {
+      "number": 186,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-14T08:04:42+09:00"
+    },
+    {
       "number": 185,
       "title": "블로그 글",
       "state": "review",
@@ -184,9 +191,21 @@
   ],
   "runs": [
     {
-      "number": 49176366905,
+      "number": 49176435338,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T08:04:49+09:00"
+    },
+    {
+      "number": 49176428766,
+      "title": "자동 실행 · 이슈 #181",
+      "state": "fail",
+      "updated_at": "2026-12-14T08:04:46+09:00"
+    },
+    {
+      "number": 49176366905,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T08:04:12+09:00"
     },
     {
@@ -211,12 +230,6 @@
       "number": 49176293353,
       "title": "직원 작업 실행",
       "state": "done",
-      "updated_at": "2026-12-14T08:03:31+09:00"
-    },
-    {
-      "number": 49176293276,
-      "title": "직원 작업 실행",
-      "state": "working",
       "updated_at": "2026-12-14T08:03:31+09:00"
     }
   ]

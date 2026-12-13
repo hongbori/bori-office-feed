@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:59:28+09:00",
+  "updated_at": "2026-12-13T19:04:32+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -51,14 +51,14 @@
       "title": "일감 정리",
       "state": "working",
       "staff": "",
-      "updated_at": "2026-12-13T18:59:14+09:00"
+      "updated_at": "2026-12-13T19:04:22+09:00"
     },
     {
       "number": 165,
       "title": "블로그 글",
       "state": "working",
       "staff": "",
-      "updated_at": "2026-12-13T18:59:12+09:00"
+      "updated_at": "2026-12-13T19:04:21+09:00"
     },
     {
       "number": 136,
@@ -135,9 +135,15 @@
   ],
   "runs": [
     {
-      "number": 49095659248,
+      "number": 49096156349,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-13T19:04:22+09:00"
+    },
+    {
+      "number": 49095659248,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-13T18:59:19+09:00"
     },
     {
@@ -157,12 +163,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-13T18:39:45+09:00"
-    },
-    {
-      "number": 49093867529,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T18:39:43+09:00"
     }
   ]
 }

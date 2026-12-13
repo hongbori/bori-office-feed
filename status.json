@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:14:10+09:00",
+  "updated_at": "2026-12-13T18:15:47+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -15,9 +15,9 @@
     },
     {
       "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #166 작업 중"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "groq",
@@ -33,26 +33,19 @@
     },
     {
       "id": "bori",
-      "status": "working",
-      "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "새 일감 살피는 중"
     }
   ],
   "kpi": {
-    "open_issues": 5,
-    "open_prs": 1,
-    "merged_prs": 61,
-    "staff_working": 4,
+    "open_issues": 4,
+    "open_prs": 0,
+    "merged_prs": 62,
+    "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 166,
-      "title": "웹 도구",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-13T18:13:56+09:00"
-    },
     {
       "number": 165,
       "title": "블로그 글",
@@ -82,6 +75,13 @@
       "updated_at": "2026-12-12T17:39:17+09:00"
     },
     {
+      "number": 166,
+      "title": "웹 도구",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-13T18:15:34+09:00"
+    },
+    {
       "number": 129,
       "title": "웹 도구",
       "state": "done",
@@ -94,20 +94,13 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-13T17:48:51+09:00"
-    },
-    {
-      "number": 122,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "hermes",
-      "updated_at": "2026-12-13T16:36:37+09:00"
     }
   ],
   "reports": [
     {
       "number": 167,
       "title": "웹 도구",
-      "state": "review",
+      "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-13T18:13:52+09:00"
     },
@@ -131,20 +124,19 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-13T15:51:15+09:00"
-    },
-    {
-      "number": 158,
-      "title": "기획·분석",
-      "state": "done",
-      "staff": "openrouter",
-      "updated_at": "2026-12-13T15:08:36+09:00"
     }
   ],
   "runs": [
     {
-      "number": 49091454536,
+      "number": 49091611059,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-13T18:15:36+09:00"
+    },
+    {
+      "number": 49091454536,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-13T18:14:01+09:00"
     },
     {
@@ -176,12 +168,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-13T17:48:53+09:00"
-    },
-    {
-      "number": 49088966770,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T17:47:10+09:00"
     }
   ]
 }

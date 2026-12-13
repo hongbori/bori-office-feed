@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:55:59+09:00",
+  "updated_at": "2026-12-14T07:59:02+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -11,7 +11,7 @@
       "id": "hermes",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #178 처리 중"
+      "detail": "이슈 #179 처리 중"
     },
     {
       "id": "gemini",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 6,
+    "open_issues": 7,
     "open_prs": 0,
     "merged_prs": 66,
     "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 179,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "hermes",
+      "updated_at": "2026-12-14T07:58:47+09:00"
+    },
     {
       "number": 178,
       "title": "블로그 글",
@@ -142,9 +149,21 @@
   ],
   "runs": [
     {
-      "number": 49175484857,
+      "number": 49175790415,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T07:58:53+09:00"
+    },
+    {
+      "number": 49175786067,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T07:58:51+09:00"
+    },
+    {
+      "number": 49175484857,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T07:55:48+09:00"
     },
     {
@@ -164,18 +183,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T07:44:07+09:00"
-    },
-    {
-      "number": 49174261718,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-14T07:44:01+09:00"
-    },
-    {
-      "number": 49174178148,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T07:43:11+09:00"
     }
   ]
 }

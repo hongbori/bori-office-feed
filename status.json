@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:54:57+09:00",
+  "updated_at": "2026-12-13T16:56:38+09:00",
   "staff": [
     {
       "id": "aside",
@@ -20,16 +20,16 @@
       "detail": "이슈 #129 작업 중"
     },
     {
-      "id": "hermes",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #154 처리 중"
-    },
-    {
       "id": "groq",
       "status": "idle",
       "status_label": "대기",
       "detail": "지금 맡은 일감 없음"
+    },
+    {
+      "id": "hermes",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "PC에서 블로그 발행 · PR 검수 · 우선 응모 대기"
     },
     {
       "id": "bori",
@@ -42,7 +42,7 @@
     "open_issues": 5,
     "open_prs": 0,
     "merged_prs": 60,
-    "staff_working": 4,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
@@ -50,15 +50,15 @@
       "number": 154,
       "title": "블로그 글",
       "state": "working",
-      "staff": "hermes",
-      "updated_at": "2026-12-13T15:31:01+09:00"
+      "staff": "",
+      "updated_at": "2026-12-13T16:56:23+09:00"
     },
     {
       "number": 136,
       "title": "블로그 글",
       "state": "working",
-      "staff": "hermes",
-      "updated_at": "2026-12-12T19:56:51+09:00"
+      "staff": "",
+      "updated_at": "2026-12-13T16:56:22+09:00"
     },
     {
       "number": 129,
@@ -135,9 +135,15 @@
   ],
   "runs": [
     {
-      "number": 49084251742,
+      "number": 49084396402,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-13T16:56:27+09:00"
+    },
+    {
+      "number": 49084251742,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-13T16:54:46+09:00"
     },
     {
@@ -151,36 +157,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-13T16:38:35+09:00"
-    },
-    {
-      "number": 49082825704,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T16:38:17+09:00"
-    },
-    {
-      "number": 49082690424,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T16:36:41+09:00"
-    },
-    {
-      "number": 49079380640,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T15:58:42+09:00"
-    },
-    {
-      "number": 49078913816,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-13T15:53:08+09:00"
-    },
-    {
-      "number": 49078904796,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-13T15:53:02+09:00"
     }
   ]
 }

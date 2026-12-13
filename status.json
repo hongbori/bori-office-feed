@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-14T07:59:02+09:00",
+  "updated_at": "2026-12-14T08:03:49+09:00",
   "staff": [
-    {
-      "id": "openrouter",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #127 작업 중"
-    },
     {
       "id": "hermes",
       "status": "working",
@@ -15,21 +9,27 @@
     },
     {
       "id": "gemini",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #180 작업 중"
+    },
+    {
+      "id": "openrouter",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #181 작업 중"
     },
     {
       "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #182 작업 중"
     },
     {
       "id": "aside",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "PC에서 팩트 검증 · SEO 전략 대기"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #183 팩트·전략 작업 중"
     },
     {
       "id": "bori",
@@ -39,19 +39,47 @@
     }
   ],
   "kpi": {
-    "open_issues": 7,
+    "open_issues": 10,
     "open_prs": 0,
     "merged_prs": 66,
-    "staff_working": 2,
+    "staff_working": 5,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 183,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-14T08:03:30+09:00"
+    },
+    {
+      "number": 182,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-14T08:03:28+09:00"
+    },
+    {
+      "number": 181,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-14T08:03:27+09:00"
+    },
+    {
+      "number": 180,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T08:03:25+09:00"
+    },
     {
       "number": 179,
       "title": "블로그 글",
       "state": "working",
       "staff": "hermes",
-      "updated_at": "2026-12-14T07:58:47+09:00"
+      "updated_at": "2026-12-14T07:59:31+09:00"
     },
     {
       "number": 178,
@@ -87,13 +115,6 @@
       "state": "working",
       "staff": "",
       "updated_at": "2026-12-13T16:58:56+09:00"
-    },
-    {
-      "number": 127,
-      "title": "자동화 작업",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-12T17:39:17+09:00"
     },
     {
       "number": 174,
@@ -149,40 +170,22 @@
   ],
   "runs": [
     {
-      "number": 49175790415,
+      "number": 49176299866,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-14T07:58:53+09:00"
+      "updated_at": "2026-12-14T08:03:35+09:00"
     },
     {
-      "number": 49175786067,
-      "title": "자동 실행",
+      "number": 49176293353,
+      "title": "직원 작업 실행",
       "state": "working",
-      "updated_at": "2026-12-14T07:58:51+09:00"
+      "updated_at": "2026-12-14T08:03:31+09:00"
     },
     {
-      "number": 49175484857,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T07:55:48+09:00"
-    },
-    {
-      "number": 49175288477,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T07:53:52+09:00"
-    },
-    {
-      "number": 49174716737,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T07:48:22+09:00"
-    },
-    {
-      "number": 49174272533,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T07:44:07+09:00"
+      "number": 49176293276,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T08:03:31+09:00"
     }
   ]
 }

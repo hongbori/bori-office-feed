@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:59:29+09:00",
+  "updated_at": "2026-12-13T11:59:52+09:00",
   "staff": [
     {
       "id": "aside",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 4건 검수 대기"
+      "detail": "초안 5건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 11,
-    "open_prs": 4,
+    "open_prs": 5,
     "merged_prs": 55,
     "staff_working": 6,
     "staff_total": 6
@@ -51,7 +51,7 @@
       "title": "일감 정리",
       "state": "review",
       "staff": "gemini",
-      "updated_at": "2026-12-13T11:59:13+09:00"
+      "updated_at": "2026-12-13T11:59:38+09:00"
     },
     {
       "number": 135,
@@ -147,6 +147,13 @@
   ],
   "reports": [
     {
+      "number": 153,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-13T11:59:33+09:00"
+    },
+    {
       "number": 134,
       "title": "웹 도구",
       "state": "review",
@@ -205,21 +212,27 @@
   ],
   "runs": [
     {
-      "number": 49059155176,
+      "number": 49059186897,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-13T11:59:19+09:00"
+      "updated_at": "2026-12-13T11:59:43+09:00"
     },
     {
-      "number": 49059152719,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-13T11:59:17+09:00"
+      "number": 49059178120,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-13T11:59:37+09:00"
+    },
+    {
+      "number": 49059155176,
+      "title": "자동 실행",
+      "state": "done",
+      "updated_at": "2026-12-13T11:59:19+09:00"
     },
     {
       "number": 49059152461,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-13T11:59:17+09:00"
     },
     {
@@ -245,12 +258,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-13T02:53:43+09:00"
-    },
-    {
-      "number": 49006542654,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-13T02:53:39+09:00"
     }
   ]
 }

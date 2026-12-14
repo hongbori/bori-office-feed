@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:06:59+09:00",
+  "updated_at": "2026-12-14T12:08:26+09:00",
   "staff": [
     {
       "id": "aside",
@@ -51,14 +51,14 @@
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-14T12:06:44+09:00"
+      "updated_at": "2026-12-14T12:08:09+09:00"
     },
     {
       "number": 208,
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-14T12:02:49+09:00"
+      "updated_at": "2026-12-14T12:07:59+09:00"
     },
     {
       "number": 179,
@@ -156,9 +156,15 @@
   ],
   "runs": [
     {
-      "number": 49203021299,
+      "number": 49203185441,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T12:08:12+09:00"
+    },
+    {
+      "number": 49203021299,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T12:06:48+09:00"
     },
     {

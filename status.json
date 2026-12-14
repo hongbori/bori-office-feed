@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:18:48+09:00",
+  "updated_at": "2026-12-14T13:19:44+09:00",
   "staff": [
     {
       "id": "aside",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "detail": "초안 2건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 8,
-    "open_prs": 1,
+    "open_prs": 2,
     "merged_prs": 83,
     "staff_working": 3,
     "staff_total": 6
@@ -126,6 +126,13 @@
   ],
   "reports": [
     {
+      "number": 238,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "",
+      "updated_at": "2026-12-14T13:19:27+09:00"
+    },
+    {
       "number": 237,
       "title": "시스템·품질 개선",
       "state": "review",
@@ -163,9 +170,15 @@
   ],
   "runs": [
     {
+      "number": 49211478166,
+      "title": "자동 실행 · 이슈 #224",
+      "state": "working",
+      "updated_at": "2026-12-14T13:19:32+09:00"
+    },
+    {
       "number": 49211371325,
       "title": "자동 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T13:18:38+09:00"
     },
     {

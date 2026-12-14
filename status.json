@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:35:49+09:00",
+  "updated_at": "2026-12-14T13:37:17+09:00",
   "staff": [
     {
       "id": "aside",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 6,
+    "open_issues": 7,
     "open_prs": 1,
     "merged_prs": 86,
     "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 247,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-14T13:36:48+09:00"
+    },
     {
       "number": 229,
       "title": "일감 정리",
@@ -149,9 +156,15 @@
   ],
   "runs": [
     {
-      "number": 49213389739,
+      "number": 49213548852,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T13:37:03+09:00"
+    },
+    {
+      "number": 49213389739,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T13:35:40+09:00"
     },
     {
@@ -177,24 +190,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T13:29:09+09:00"
-    },
-    {
-      "number": 49212601349,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T13:29:02+09:00"
-    },
-    {
-      "number": 49212598129,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-14T13:29:00+09:00"
-    },
-    {
-      "number": 49212505343,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T13:28:10+09:00"
     }
   ]
 }

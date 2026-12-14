@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-14T10:05:51+09:00",
+  "updated_at": "2026-12-14T10:06:14+09:00",
   "staff": [
+    {
+      "id": "aside",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #194 팩트·전략 작업 중"
+    },
     {
       "id": "gemini",
       "status": "working",
@@ -11,13 +17,7 @@
       "id": "hermes",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #196 처리 중"
-    },
-    {
-      "id": "aside",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #194 팩트·전략 작업 중"
+      "detail": "이슈 #179 처리 중"
     },
     {
       "id": "groq",
@@ -33,25 +33,32 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 12,
-    "open_prs": 0,
+    "open_prs": 1,
     "merged_prs": 71,
-    "staff_working": 3,
+    "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 179,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "hermes",
+      "updated_at": "2026-12-14T10:06:02+09:00"
+    },
     {
       "number": 197,
       "title": "블로그 글",
       "state": "review",
       "staff": "gemini",
-      "updated_at": "2026-12-14T10:05:35+09:00"
+      "updated_at": "2026-12-14T10:06:00+09:00"
     },
     {
       "number": 194,
@@ -110,13 +117,6 @@
       "updated_at": "2026-12-14T08:05:49+09:00"
     },
     {
-      "number": 179,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "hermes",
-      "updated_at": "2026-12-14T07:59:31+09:00"
-    },
-    {
       "number": 178,
       "title": "블로그 글",
       "state": "working",
@@ -154,6 +154,13 @@
   ],
   "reports": [
     {
+      "number": 198,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T10:05:55+09:00"
+    },
+    {
       "number": 192,
       "title": "블로그 글",
       "state": "done",
@@ -184,15 +191,27 @@
   ],
   "runs": [
     {
-      "number": 49189343973,
+      "number": 49189394862,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T10:06:06+09:00"
+    },
+    {
+      "number": 49189381243,
+      "title": "자동 실행 · 이슈 #197",
+      "state": "fail",
+      "updated_at": "2026-12-14T10:05:59+09:00"
+    },
+    {
+      "number": 49189343973,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T10:05:39+09:00"
     },
     {
       "number": 49189340441,
       "title": "직원 작업 실행 · 이슈 #164",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T10:05:38+09:00"
     },
     {
@@ -212,12 +231,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T09:48:59+09:00"
-    },
-    {
-      "number": 49187254755,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T09:46:35+09:00"
     }
   ]
 }

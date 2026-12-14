@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-14T10:30:02+09:00",
+  "updated_at": "2026-12-14T10:30:53+09:00",
   "staff": [
-    {
-      "id": "hermes",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #170 처리 중"
-    },
     {
       "id": "gemini",
       "status": "working",
@@ -18,6 +12,12 @@
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #206 팩트·전략 작업 중"
+    },
+    {
+      "id": "hermes",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #208 처리 중"
     },
     {
       "id": "groq",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 12,
+    "open_issues": 13,
     "open_prs": 1,
     "merged_prs": 74,
     "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 208,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "hermes",
+      "updated_at": "2026-12-14T10:30:37+09:00"
+    },
     {
       "number": 206,
       "title": "영상·클립",
@@ -191,9 +198,15 @@
   ],
   "runs": [
     {
-      "number": 49192078073,
-      "title": "자동 실행 · 이슈 #203",
+      "number": 49192180142,
+      "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T10:30:42+09:00"
+    },
+    {
+      "number": 49192078073,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T10:29:53+09:00"
     },
     {
@@ -207,12 +220,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T10:14:41+09:00"
-    },
-    {
-      "number": 49190278158,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T10:13:44+09:00"
     }
   ]
 }

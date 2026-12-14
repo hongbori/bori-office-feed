@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:47:34+09:00",
+  "updated_at": "2026-12-14T14:48:57+09:00",
   "staff": [
     {
       "id": "aside",
@@ -8,22 +8,22 @@
       "detail": "이슈 #251 팩트·전략 작업 중"
     },
     {
-      "id": "groq",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #261 작업 중"
-    },
-    {
       "id": "openrouter",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #262 작업 중"
     },
     {
-      "id": "gemini",
+      "id": "groq",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #260 작업 중"
+      "detail": "이슈 #261 작업 중"
+    },
+    {
+      "id": "gemini",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "hermes",
@@ -35,23 +35,23 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 9,
-    "open_prs": 2,
+    "open_issues": 8,
+    "open_prs": 3,
     "merged_prs": 87,
-    "staff_working": 5,
+    "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
     {
-      "number": 260,
-      "title": "시스템·품질 개선",
+      "number": 261,
+      "title": "기획·분석",
       "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T14:47:17+09:00"
+      "staff": "groq",
+      "updated_at": "2026-12-14T14:48:52+09:00"
     },
     {
       "number": 262,
@@ -59,13 +59,6 @@
       "state": "review",
       "staff": "openrouter",
       "updated_at": "2026-12-14T14:46:52+09:00"
-    },
-    {
-      "number": 261,
-      "title": "기획·분석",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-14T14:46:51+09:00"
     },
     {
       "number": 251,
@@ -110,6 +103,13 @@
       "updated_at": "2026-12-14T12:08:50+09:00"
     },
     {
+      "number": 260,
+      "title": "시스템·품질 개선",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T14:48:45+09:00"
+    },
+    {
       "number": 256,
       "title": "시스템·품질 개선",
       "state": "done",
@@ -122,22 +122,22 @@
       "state": "done",
       "staff": "openrouter",
       "updated_at": "2026-12-14T14:41:28+09:00"
-    },
-    {
-      "number": 253,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "groq",
-      "updated_at": "2026-12-14T14:41:26+09:00"
     }
   ],
   "reports": [
     {
-      "number": 263,
-      "title": "시스템·품질 개선",
+      "number": 265,
+      "title": "자동화 작업",
       "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T14:47:13+09:00"
+      "staff": "openrouter",
+      "updated_at": "2026-12-14T14:48:54+09:00"
+    },
+    {
+      "number": 264,
+      "title": "기획·분석",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-14T14:48:48+09:00"
     },
     {
       "number": 239,
@@ -177,9 +177,21 @@
   ],
   "runs": [
     {
-      "number": 49222054437,
+      "number": 49222230766,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-14T14:48:51+09:00"
+    },
+    {
+      "number": 49222222429,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T14:48:47+09:00"
+    },
+    {
+      "number": 49222054437,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T14:47:23+09:00"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:39:05+09:00",
+  "updated_at": "2026-12-14T12:41:13+09:00",
   "staff": [
     {
       "id": "aside",
@@ -33,16 +33,16 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 10,
-    "open_prs": 0,
+    "open_prs": 1,
     "merged_prs": 82,
-    "staff_working": 2,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
@@ -51,7 +51,7 @@
       "title": "블로그 글",
       "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-14T12:39:03+09:00"
+      "updated_at": "2026-12-14T12:40:58+09:00"
     },
     {
       "number": 224,
@@ -140,6 +140,13 @@
   ],
   "reports": [
     {
+      "number": 228,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-14T12:40:54+09:00"
+    },
+    {
       "number": 226,
       "title": "기획·분석",
       "state": "done",
@@ -170,15 +177,27 @@
   ],
   "runs": [
     {
-      "number": 49206775382,
+      "number": 49207013029,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T12:41:02+09:00"
+    },
+    {
+      "number": 49207003486,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-14T12:40:57+09:00"
+    },
+    {
+      "number": 49206775382,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T12:38:55+09:00"
     },
     {
       "number": 49206771153,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T12:38:52+09:00"
     },
     {
@@ -204,12 +223,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-14T12:36:58+09:00"
-    },
-    {
-      "number": 49206313449,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T12:34:57+09:00"
     }
   ]
 }

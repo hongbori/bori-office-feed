@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:41:13+09:00",
+  "updated_at": "2026-12-14T12:41:53+09:00",
   "staff": [
     {
       "id": "aside",
@@ -8,13 +8,13 @@
       "detail": "이슈 #224 팩트·전략 작업 중"
     },
     {
-      "id": "groq",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #218 작업 중"
+      "id": "gemini",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
-      "id": "gemini",
+      "id": "groq",
       "status": "idle",
       "status_label": "대기",
       "detail": "지금 맡은 일감 없음"
@@ -33,26 +33,19 @@
     },
     {
       "id": "bori",
-      "status": "working",
-      "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "새 일감 살피는 중"
     }
   ],
   "kpi": {
-    "open_issues": 10,
-    "open_prs": 1,
+    "open_issues": 9,
+    "open_prs": 0,
     "merged_prs": 82,
-    "staff_working": 3,
+    "staff_working": 1,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 218,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-14T12:40:58+09:00"
-    },
     {
       "number": 224,
       "title": "일감 정리",
@@ -117,6 +110,13 @@
       "updated_at": "2026-12-14T10:54:56+09:00"
     },
     {
+      "number": 218,
+      "title": "블로그 글",
+      "state": "done",
+      "staff": "groq",
+      "updated_at": "2026-12-14T12:41:40+09:00"
+    },
+    {
       "number": 220,
       "title": "기획·분석",
       "state": "done",
@@ -129,23 +129,9 @@
       "state": "done",
       "staff": "groq",
       "updated_at": "2026-12-14T12:36:50+09:00"
-    },
-    {
-      "number": 222,
-      "title": "영상·클립",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T12:33:55+09:00"
     }
   ],
   "reports": [
-    {
-      "number": 228,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-14T12:40:54+09:00"
-    },
     {
       "number": 226,
       "title": "기획·분석",
@@ -177,9 +163,15 @@
   ],
   "runs": [
     {
-      "number": 49207013029,
+      "number": 49207088528,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T12:41:43+09:00"
+    },
+    {
+      "number": 49207013029,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T12:41:02+09:00"
     },
     {
@@ -217,12 +209,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T12:37:00+09:00"
-    },
-    {
-      "number": 49206553259,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T12:36:58+09:00"
     }
   ]
 }

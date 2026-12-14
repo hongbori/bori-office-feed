@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-14T10:11:46+09:00",
+  "updated_at": "2026-12-14T10:13:56+09:00",
   "staff": [
-    {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #182 작업 중"
-    },
-    {
-      "id": "hermes",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #179 처리 중"
-    },
     {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #203 팩트·전략 작업 중"
+    },
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #170 작업 중"
+    },
+    {
+      "id": "hermes",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #170 처리 중"
     },
     {
       "id": "groq",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 11,
+    "open_issues": 10,
     "open_prs": 0,
     "merged_prs": 74,
     "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 170,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T10:13:35+09:00"
+    },
     {
       "number": 203,
       "title": "영상·클립",
@@ -89,25 +96,11 @@
       "updated_at": "2026-12-14T09:21:15+09:00"
     },
     {
-      "number": 170,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "hermes",
-      "updated_at": "2026-12-14T08:45:43+09:00"
-    },
-    {
       "number": 191,
       "title": "일감 정리",
       "state": "working",
       "staff": "hermes",
       "updated_at": "2026-12-14T08:45:40+09:00"
-    },
-    {
-      "number": 182,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T08:05:49+09:00"
     },
     {
       "number": 178,
@@ -124,6 +117,13 @@
       "updated_at": "2026-12-14T07:53:46+09:00"
     },
     {
+      "number": 182,
+      "title": "블로그 글",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T10:13:38+09:00"
+    },
+    {
       "number": 204,
       "title": "영상·클립",
       "state": "done",
@@ -136,13 +136,6 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-14T10:11:10+09:00"
-    },
-    {
-      "number": 199,
-      "title": "시스템·품질 개선",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T10:11:05+09:00"
     }
   ],
   "reports": [
@@ -177,9 +170,15 @@
   ],
   "runs": [
     {
-      "number": 49190034824,
+      "number": 49190278158,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T10:13:44+09:00"
+    },
+    {
+      "number": 49190034824,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T10:11:36+09:00"
     },
     {

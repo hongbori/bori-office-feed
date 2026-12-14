@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14T12:08:26+09:00",
+  "updated_at": "2026-12-14T12:09:00+09:00",
   "staff": [
     {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #217 팩트·전략 작업 중"
+      "detail": "이슈 #208 팩트·전략 작업 중"
     },
     {
       "id": "gemini",
@@ -47,18 +47,18 @@
   },
   "issues": [
     {
-      "number": 217,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-14T12:08:09+09:00"
-    },
-    {
       "number": 208,
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-14T12:07:59+09:00"
+      "updated_at": "2026-12-14T12:08:50+09:00"
+    },
+    {
+      "number": 217,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-14T12:08:47+09:00"
     },
     {
       "number": 179,
@@ -156,9 +156,15 @@
   ],
   "runs": [
     {
-      "number": 49203185441,
+      "number": 49203264249,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T12:08:51+09:00"
+    },
+    {
+      "number": 49203185441,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T12:08:12+09:00"
     },
     {

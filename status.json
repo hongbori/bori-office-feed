@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:43:15+09:00",
+  "updated_at": "2026-12-14T09:44:03+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -8,16 +8,16 @@
       "detail": "이슈 #182 작업 중"
     },
     {
-      "id": "hermes",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #193 처리 중"
-    },
-    {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #195 팩트·전략 작업 중"
+    },
+    {
+      "id": "hermes",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #196 처리 중"
     },
     {
       "id": "groq",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 11,
+    "open_issues": 12,
     "open_prs": 0,
     "merged_prs": 71,
     "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 196,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "hermes",
+      "updated_at": "2026-12-14T09:43:48+09:00"
+    },
     {
       "number": 195,
       "title": "일감 정리",
@@ -177,9 +184,15 @@
   ],
   "runs": [
     {
-      "number": 49186856953,
+      "number": 49186948403,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T09:43:54+09:00"
+    },
+    {
+      "number": 49186856953,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T09:43:04+09:00"
     },
     {
@@ -193,30 +206,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T09:20:22+09:00"
-    },
-    {
-      "number": 49181982215,
-      "title": "자동 실행 · 이슈 #117",
-      "state": "done",
-      "updated_at": "2026-12-14T08:58:53+09:00"
-    },
-    {
-      "number": 49181879740,
-      "title": "자동 실행 · 이슈 #117",
-      "state": "done",
-      "updated_at": "2026-12-14T08:57:49+09:00"
-    },
-    {
-      "number": 49181518318,
-      "title": "자동 실행 · 이슈 #117",
-      "state": "done",
-      "updated_at": "2026-12-14T08:54:07+09:00"
-    },
-    {
-      "number": 49180704090,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T08:45:58+09:00"
     }
   ]
 }

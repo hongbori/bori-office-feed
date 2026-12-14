@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:38:06+09:00",
+  "updated_at": "2026-12-14T14:41:43+09:00",
   "staff": [
     {
       "id": "aside",
@@ -9,21 +9,21 @@
     },
     {
       "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #252 작업 중"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "groq",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #253 작업 중"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "openrouter",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #256 작업 중"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "hermes",
@@ -35,45 +35,17 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 5건 검수 대기"
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 10,
-    "open_prs": 5,
+    "open_issues": 6,
+    "open_prs": 1,
     "merged_prs": 87,
-    "staff_working": 5,
+    "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 256,
-      "title": "시스템·품질 개선",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-14T14:37:37+09:00"
-    },
-    {
-      "number": 254,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-14T14:36:53+09:00"
-    },
-    {
-      "number": 253,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-14T14:36:10+09:00"
-    },
-    {
-      "number": 252,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T14:34:56+09:00"
-    },
     {
       "number": 251,
       "title": "블로그 글",
@@ -117,56 +89,28 @@
       "updated_at": "2026-12-14T12:08:50+09:00"
     },
     {
-      "number": 250,
-      "title": "일감 정리",
+      "number": 256,
+      "title": "시스템·품질 개선",
       "state": "done",
-      "staff": "aside",
-      "updated_at": "2026-12-14T14:31:53+09:00"
+      "staff": "openrouter",
+      "updated_at": "2026-12-14T14:41:30+09:00"
     },
     {
-      "number": 247,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "aside",
-      "updated_at": "2026-12-14T13:50:35+09:00"
-    },
-    {
-      "number": 248,
+      "number": 254,
       "title": "블로그 글",
       "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T13:47:11+09:00"
+      "staff": "openrouter",
+      "updated_at": "2026-12-14T14:41:28+09:00"
+    },
+    {
+      "number": 253,
+      "title": "블로그 글",
+      "state": "done",
+      "staff": "groq",
+      "updated_at": "2026-12-14T14:41:26+09:00"
     }
   ],
   "reports": [
-    {
-      "number": 259,
-      "title": "시스템·품질 개선",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-14T14:37:33+09:00"
-    },
-    {
-      "number": 258,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-14T14:36:50+09:00"
-    },
-    {
-      "number": 257,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-14T14:36:04+09:00"
-    },
-    {
-      "number": 255,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T14:34:52+09:00"
-    },
     {
       "number": 239,
       "title": "블로그 글",
@@ -205,9 +149,15 @@
   ],
   "runs": [
     {
-      "number": 49220856555,
+      "number": 49221318796,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T14:41:32+09:00"
+    },
+    {
+      "number": 49220856555,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T14:37:51+09:00"
     },
     {
@@ -245,12 +195,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T14:35:42+09:00"
-    },
-    {
-      "number": 49220581011,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T14:35:40+09:00"
     }
   ]
 }

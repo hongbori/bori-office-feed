@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:49:09+09:00",
+  "updated_at": "2026-12-14T10:02:47+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 11,
+    "open_issues": 12,
     "open_prs": 0,
     "merged_prs": 71,
     "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 197,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-14T10:02:34+09:00"
+    },
     {
       "number": 194,
       "title": "영상·클립",
@@ -177,9 +184,15 @@
   ],
   "runs": [
     {
+      "number": 49188999709,
+      "title": "자동 실행 · 이슈 #164",
+      "state": "working",
+      "updated_at": "2026-12-14T10:02:37+09:00"
+    },
+    {
       "number": 49187507941,
       "title": "자동 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T09:48:59+09:00"
     },
     {

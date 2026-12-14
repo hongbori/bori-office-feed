@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:24:21+09:00",
+  "updated_at": "2026-12-14T13:25:23+09:00",
   "staff": [
     {
       "id": "aside",
@@ -8,19 +8,19 @@
       "detail": "이슈 #217 팩트·전략 작업 중"
     },
     {
-      "id": "gemini",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "id": "openrouter",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #240 작업 중"
     },
     {
       "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #241 작업 중"
     },
     {
-      "id": "openrouter",
+      "id": "gemini",
       "status": "idle",
       "status_label": "대기",
       "detail": "지금 맡은 일감 없음"
@@ -39,13 +39,27 @@
     }
   ],
   "kpi": {
-    "open_issues": 6,
+    "open_issues": 8,
     "open_prs": 1,
     "merged_prs": 83,
-    "staff_working": 2,
+    "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 241,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-14T13:25:08+09:00"
+    },
+    {
+      "number": 240,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-14T13:25:06+09:00"
+    },
     {
       "number": 217,
       "title": "블로그 글",
@@ -149,22 +163,40 @@
   ],
   "runs": [
     {
-      "number": 49212034468,
+      "number": 49212160997,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-14T13:24:10+09:00"
+      "updated_at": "2026-12-14T13:25:13+09:00"
     },
     {
-      "number": 49211836688,
+      "number": 49212157458,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T13:25:11+09:00"
+    },
+    {
+      "number": 49212156910,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T13:25:11+09:00"
+    },
+    {
+      "number": 49212154732,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T13:25:10+09:00"
+    },
+    {
+      "number": 49212154574,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T13:25:10+09:00"
+    },
+    {
+      "number": 49212034468,
       "title": "자동 실행",
       "state": "done",
-      "updated_at": "2026-12-14T13:22:28+09:00"
-    },
-    {
-      "number": 49211643478,
-      "title": "자동 실행 · 이슈 #223",
-      "state": "done",
-      "updated_at": "2026-12-14T13:20:51+09:00"
+      "updated_at": "2026-12-14T13:24:10+09:00"
     }
   ]
 }

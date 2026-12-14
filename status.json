@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14T13:20:50+09:00",
+  "updated_at": "2026-12-14T13:21:02+09:00",
   "staff": [
     {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #224 팩트·전략 작업 중"
+      "detail": "이슈 #229 팩트·전략 작업 중"
     },
     {
       "id": "gemini",
@@ -39,20 +39,13 @@
     }
   ],
   "kpi": {
-    "open_issues": 7,
+    "open_issues": 6,
     "open_prs": 1,
     "merged_prs": 83,
     "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 224,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-14T13:20:48+09:00"
-    },
     {
       "number": 229,
       "title": "일감 정리",
@@ -96,6 +89,13 @@
       "updated_at": "2026-12-14T10:54:56+09:00"
     },
     {
+      "number": 224,
+      "title": "일감 정리",
+      "state": "done",
+      "staff": "aside",
+      "updated_at": "2026-12-14T13:20:48+09:00"
+    },
+    {
       "number": 236,
       "title": "시스템·품질 개선",
       "state": "done",
@@ -108,13 +108,6 @@
       "state": "done",
       "staff": "groq",
       "updated_at": "2026-12-14T13:17:52+09:00"
-    },
-    {
-      "number": 232,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "groq",
-      "updated_at": "2026-12-14T13:12:24+09:00"
     }
   ],
   "reports": [
@@ -156,16 +149,10 @@
   ],
   "runs": [
     {
-      "number": 49211639440,
-      "title": "자동 실행 · 이슈 #224",
+      "number": 49211643478,
+      "title": "자동 실행 · 이슈 #223",
       "state": "working",
-      "updated_at": "2026-12-14T13:20:49+09:00"
-    },
-    {
-      "number": 49211607794,
-      "title": "자동 실행",
-      "state": "working",
-      "updated_at": "2026-12-14T13:20:33+09:00"
+      "updated_at": "2026-12-14T13:20:51+09:00"
     },
     {
       "number": 49211478166,
@@ -184,12 +171,6 @@
       "title": "자동 실행",
       "state": "fail",
       "updated_at": "2026-12-14T13:18:33+09:00"
-    },
-    {
-      "number": 49211319861,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T13:18:12+09:00"
     }
   ]
 }

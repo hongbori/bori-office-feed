@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-14T13:20:26+09:00",
+  "updated_at": "2026-12-14T13:20:50+09:00",
   "staff": [
-    {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #236 작업 중"
-    },
     {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #216 팩트·전략 작업 중"
+      "detail": "이슈 #224 팩트·전략 작업 중"
+    },
+    {
+      "id": "gemini",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "groq",
@@ -35,17 +35,31 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 8,
-    "open_prs": 2,
+    "open_issues": 7,
+    "open_prs": 1,
     "merged_prs": 83,
-    "staff_working": 3,
+    "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 224,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-14T13:20:48+09:00"
+    },
+    {
+      "number": 229,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-14T13:20:28+09:00"
+    },
     {
       "number": 216,
       "title": "블로그 글",
@@ -54,32 +68,11 @@
       "updated_at": "2026-12-14T13:20:21+09:00"
     },
     {
-      "number": 224,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-14T13:20:09+09:00"
-    },
-    {
       "number": 205,
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-14T13:19:49+09:00"
-    },
-    {
-      "number": 236,
-      "title": "시스템·품질 개선",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T13:18:33+09:00"
-    },
-    {
-      "number": 229,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-14T13:18:05+09:00"
     },
     {
       "number": 217,
@@ -103,6 +96,13 @@
       "updated_at": "2026-12-14T10:54:56+09:00"
     },
     {
+      "number": 236,
+      "title": "시스템·품질 개선",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T13:20:26+09:00"
+    },
+    {
       "number": 234,
       "title": "일감 정리",
       "state": "done",
@@ -115,13 +115,6 @@
       "state": "done",
       "staff": "groq",
       "updated_at": "2026-12-14T13:12:24+09:00"
-    },
-    {
-      "number": 230,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-14T12:59:06+09:00"
     }
   ],
   "reports": [
@@ -131,13 +124,6 @@
       "state": "review",
       "staff": "",
       "updated_at": "2026-12-14T13:20:04+09:00"
-    },
-    {
-      "number": 238,
-      "title": "일감 정리",
-      "state": "review",
-      "staff": "",
-      "updated_at": "2026-12-14T13:19:27+09:00"
     },
     {
       "number": 231,
@@ -170,28 +156,16 @@
   ],
   "runs": [
     {
-      "number": 49211588395,
-      "title": "자동 실행",
+      "number": 49211639440,
+      "title": "자동 실행 · 이슈 #224",
       "state": "working",
-      "updated_at": "2026-12-14T13:20:24+09:00"
+      "updated_at": "2026-12-14T13:20:49+09:00"
     },
     {
-      "number": 49211585267,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-14T13:20:23+09:00"
-    },
-    {
-      "number": 49211585210,
+      "number": 49211607794,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-14T13:20:23+09:00"
-    },
-    {
-      "number": 49211565781,
-      "title": "자동 실행",
-      "state": "working",
-      "updated_at": "2026-12-14T13:20:14+09:00"
+      "updated_at": "2026-12-14T13:20:33+09:00"
     },
     {
       "number": 49211478166,

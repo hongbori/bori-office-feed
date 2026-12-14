@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:54:25+09:00",
+  "updated_at": "2026-12-14T10:55:51+09:00",
   "staff": [
     {
       "id": "hermes",
@@ -33,16 +33,16 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 10,
-    "open_prs": 0,
+    "open_prs": 1,
     "merged_prs": 79,
-    "staff_working": 2,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
@@ -51,7 +51,7 @@
       "title": "영상·클립",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-14T10:31:03+09:00"
+      "updated_at": "2026-12-14T10:54:56+09:00"
     },
     {
       "number": 208,
@@ -140,6 +140,13 @@
   ],
   "reports": [
     {
+      "number": 215,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "",
+      "updated_at": "2026-12-14T10:55:35+09:00"
+    },
+    {
       "number": 214,
       "title": "영상·클립",
       "state": "done",
@@ -170,9 +177,15 @@
   ],
   "runs": [
     {
+      "number": 49194930243,
+      "title": "자동 실행 · 이슈 #214",
+      "state": "working",
+      "updated_at": "2026-12-14T10:55:40+09:00"
+    },
+    {
       "number": 49194770362,
       "title": "자동 실행 · 이슈 #203",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T10:54:16+09:00"
     },
     {
@@ -192,12 +205,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T10:40:33+09:00"
-    },
-    {
-      "number": 49193237203,
-      "title": "자동 실행 · 이슈 #209",
-      "state": "fail",
-      "updated_at": "2026-12-14T10:40:17+09:00"
     }
   ]
 }

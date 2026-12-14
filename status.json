@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:44:16+09:00",
+  "updated_at": "2026-12-14T13:44:45+09:00",
   "staff": [
     {
       "id": "aside",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "detail": "초안 2건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 8,
-    "open_prs": 1,
+    "open_prs": 2,
     "merged_prs": 86,
     "staff_working": 3,
     "staff_total": 6
@@ -51,7 +51,7 @@
       "title": "블로그 글",
       "state": "review",
       "staff": "gemini",
-      "updated_at": "2026-12-14T13:44:02+09:00"
+      "updated_at": "2026-12-14T13:44:28+09:00"
     },
     {
       "number": 247,
@@ -126,6 +126,13 @@
   ],
   "reports": [
     {
+      "number": 249,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-14T13:44:23+09:00"
+    },
+    {
       "number": 239,
       "title": "블로그 글",
       "state": "review",
@@ -163,21 +170,27 @@
   ],
   "runs": [
     {
-      "number": 49214355673,
+      "number": 49214406485,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-14T13:44:07+09:00"
+      "updated_at": "2026-12-14T13:44:33+09:00"
     },
     {
-      "number": 49214352789,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-14T13:44:05+09:00"
+      "number": 49214392838,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-14T13:44:26+09:00"
+    },
+    {
+      "number": 49214355673,
+      "title": "자동 실행",
+      "state": "done",
+      "updated_at": "2026-12-14T13:44:07+09:00"
     },
     {
       "number": 49214352515,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T13:44:05+09:00"
     },
     {
@@ -191,12 +204,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T13:37:03+09:00"
-    },
-    {
-      "number": 49213389739,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T13:35:40+09:00"
     }
   ]
 }

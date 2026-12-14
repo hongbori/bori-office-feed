@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:10:09+09:00",
+  "updated_at": "2026-12-14T19:10:59+09:00",
   "staff": [
     {
       "id": "aside",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 4,
-    "open_prs": 2,
+    "open_prs": 3,
     "merged_prs": 92,
     "staff_working": 2,
     "staff_total": 6
@@ -98,6 +98,13 @@
   ],
   "reports": [
     {
+      "number": 279,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "",
+      "updated_at": "2026-12-14T19:10:38+09:00"
+    },
+    {
       "number": 278,
       "title": "블로그 글",
       "state": "review",
@@ -142,9 +149,15 @@
   ],
   "runs": [
     {
+      "number": 49262148574,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T19:10:48+09:00"
+    },
+    {
       "number": 49261990698,
       "title": "자동 실행 · 이슈 #208",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T19:09:58+09:00"
     },
     {

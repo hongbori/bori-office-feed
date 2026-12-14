@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:21:02+09:00",
+  "updated_at": "2026-12-14T13:22:38+09:00",
   "staff": [
     {
       "id": "aside",
@@ -51,7 +51,7 @@
       "title": "일감 정리",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-14T13:20:28+09:00"
+      "updated_at": "2026-12-14T13:22:23+09:00"
     },
     {
       "number": 216,
@@ -149,28 +149,16 @@
   ],
   "runs": [
     {
+      "number": 49211836688,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-14T13:22:28+09:00"
+    },
+    {
       "number": 49211643478,
       "title": "자동 실행 · 이슈 #223",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-14T13:20:51+09:00"
-    },
-    {
-      "number": 49211478166,
-      "title": "자동 실행 · 이슈 #224",
-      "state": "done",
-      "updated_at": "2026-12-14T13:19:32+09:00"
-    },
-    {
-      "number": 49211371325,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T13:18:38+09:00"
-    },
-    {
-      "number": 49211362332,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-14T13:18:33+09:00"
     }
   ]
 }

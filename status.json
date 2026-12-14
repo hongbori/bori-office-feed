@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:46:45+09:00",
+  "updated_at": "2026-12-14T09:49:09+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -39,7 +39,7 @@
     }
   ],
   "kpi": {
-    "open_issues": 12,
+    "open_issues": 11,
     "open_prs": 0,
     "merged_prs": 71,
     "staff_working": 3,
@@ -51,14 +51,7 @@
       "title": "영상·클립",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-14T09:46:31+09:00"
-    },
-    {
-      "number": 183,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-14T09:46:11+09:00"
+      "updated_at": "2026-12-14T09:48:53+09:00"
     },
     {
       "number": 196,
@@ -131,6 +124,13 @@
       "updated_at": "2026-12-14T07:53:46+09:00"
     },
     {
+      "number": 183,
+      "title": "블로그 글",
+      "state": "done",
+      "staff": "aside",
+      "updated_at": "2026-12-14T09:48:56+09:00"
+    },
+    {
       "number": 188,
       "title": "기획·분석",
       "state": "done",
@@ -143,13 +143,6 @@
       "state": "done",
       "staff": "gemini",
       "updated_at": "2026-12-14T08:28:53+09:00"
-    },
-    {
-      "number": 181,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "openrouter",
-      "updated_at": "2026-12-14T08:05:44+09:00"
     }
   ],
   "reports": [
@@ -184,9 +177,15 @@
   ],
   "runs": [
     {
-      "number": 49187254755,
+      "number": 49187507941,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-14T09:48:59+09:00"
+    },
+    {
+      "number": 49187254755,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-14T09:46:35+09:00"
     },
     {
@@ -206,12 +205,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-14T09:43:04+09:00"
-    },
-    {
-      "number": 49184961035,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-14T09:25:58+09:00"
     }
   ]
 }

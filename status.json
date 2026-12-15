@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:21:06+09:00",
+  "updated_at": "2026-12-16T08:23:54+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -51,7 +51,7 @@
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-16T08:20:50+09:00"
+      "updated_at": "2026-12-16T08:23:39+09:00"
     },
     {
       "number": 302,
@@ -163,9 +163,15 @@
   ],
   "runs": [
     {
-      "number": 49672808456,
+      "number": 49673288947,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-16T08:23:42+09:00"
+    },
+    {
+      "number": 49672808456,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-16T08:20:55+09:00"
     },
     {

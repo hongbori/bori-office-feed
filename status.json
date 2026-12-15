@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:56:01+09:00",
+  "updated_at": "2026-12-16T08:00:12+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -11,16 +11,16 @@
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #296 팩트·전략 작업 중"
-    },
-    {
-      "id": "gemini",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "detail": "이슈 #251 팩트·전략 작업 중"
     },
     {
       "id": "groq",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #300 작업 중"
+    },
+    {
+      "id": "gemini",
       "status": "idle",
       "status_label": "대기",
       "detail": "지금 맡은 일감 없음"
@@ -39,19 +39,26 @@
     }
   ],
   "kpi": {
-    "open_issues": 7,
+    "open_issues": 8,
     "open_prs": 2,
     "merged_prs": 97,
-    "staff_working": 3,
+    "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
     {
+      "number": 300,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-16T07:59:53+09:00"
+    },
+    {
       "number": 251,
       "title": "블로그 글",
       "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-16T07:51:57+09:00"
+      "staff": "aside",
+      "updated_at": "2026-12-16T07:59:51+09:00"
     },
     {
       "number": 296,
@@ -163,9 +170,21 @@
   ],
   "runs": [
     {
-      "number": 49668405759,
+      "number": 49669119488,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-16T08:00:00+09:00"
+    },
+    {
+      "number": 49669109619,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-16T07:59:57+09:00"
+    },
+    {
+      "number": 49668405759,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-16T07:55:49+09:00"
     },
     {
@@ -173,42 +192,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-16T07:52:30+09:00"
-    },
-    {
-      "number": 49667799770,
-      "title": "자동 실행 · 이슈 #298",
-      "state": "fail",
-      "updated_at": "2026-12-16T07:52:23+09:00"
-    },
-    {
-      "number": 49667729215,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T07:51:59+09:00"
-    },
-    {
-      "number": 49667722648,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T07:51:57+09:00"
-    },
-    {
-      "number": 49667281020,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T07:49:30+09:00"
-    },
-    {
-      "number": 49667267631,
-      "title": "자동 실행 · 이슈 #281",
-      "state": "fail",
-      "updated_at": "2026-12-16T07:49:25+09:00"
-    },
-    {
-      "number": 49666971656,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T07:47:46+09:00"
     }
   ]
 }

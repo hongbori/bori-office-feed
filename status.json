@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:02:23+09:00",
+  "updated_at": "2026-12-15T11:14:38+09:00",
   "staff": [
     {
       "id": "groq",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "detail": "초안 2건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 6,
-    "open_prs": 1,
+    "open_prs": 2,
     "merged_prs": 94,
     "staff_working": 3,
     "staff_total": 6
@@ -51,7 +51,7 @@
       "title": "영상·클립",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-15T11:02:05+09:00"
+      "updated_at": "2026-12-15T11:05:32+09:00"
     },
     {
       "number": 281,
@@ -112,6 +112,13 @@
   ],
   "reports": [
     {
+      "number": 283,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "",
+      "updated_at": "2026-12-15T11:14:21+09:00"
+    },
+    {
       "number": 239,
       "title": "블로그 글",
       "state": "review",
@@ -149,9 +156,15 @@
   ],
   "runs": [
     {
+      "number": 49445066146,
+      "title": "자동 실행 · 이슈 #282",
+      "state": "working",
+      "updated_at": "2026-12-15T11:14:26+09:00"
+    },
+    {
       "number": 49443340150,
       "title": "자동 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-15T11:02:11+09:00"
     },
     {

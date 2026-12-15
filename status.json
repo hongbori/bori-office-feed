@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-15T12:13:10+09:00",
+  "updated_at": "2026-12-15T12:13:29+09:00",
   "staff": [
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #285 작업 중"
+    },
     {
       "id": "groq",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #281 작업 중"
+      "detail": "이슈 #286 작업 중"
     },
     {
       "id": "aside",
@@ -14,16 +20,10 @@
       "detail": "이슈 #282 팩트·전략 작업 중"
     },
     {
-      "id": "gemini",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
-    },
-    {
       "id": "openrouter",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #287 작업 중"
     },
     {
       "id": "hermes",
@@ -39,19 +39,40 @@
     }
   ],
   "kpi": {
-    "open_issues": 6,
+    "open_issues": 8,
     "open_prs": 1,
     "merged_prs": 95,
-    "staff_working": 3,
+    "staff_working": 5,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 287,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-15T12:13:27+09:00"
+    },
     {
       "number": 282,
       "title": "영상·클립",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-15T12:12:56+09:00"
+      "updated_at": "2026-12-15T12:13:15+09:00"
+    },
+    {
+      "number": 286,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-15T12:13:14+09:00"
+    },
+    {
+      "number": 285,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-15T12:13:12+09:00"
     },
     {
       "number": 281,
@@ -80,13 +101,6 @@
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-14T15:24:53+09:00"
-    },
-    {
-      "number": 229,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-14T13:35:39+09:00"
     },
     {
       "number": 277,
@@ -149,9 +163,39 @@
   ],
   "runs": [
     {
+      "number": 49453215165,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-15T12:13:19+09:00"
+    },
+    {
+      "number": 49453211115,
+      "title": "직원 작업 실행 · 이슈 #282",
+      "state": "working",
+      "updated_at": "2026-12-15T12:13:17+09:00"
+    },
+    {
+      "number": 49453211092,
+      "title": "직원 작업 실행 · 이슈 #282",
+      "state": "working",
+      "updated_at": "2026-12-15T12:13:17+09:00"
+    },
+    {
+      "number": 49453206763,
+      "title": "직원 작업 실행 · 이슈 #282",
+      "state": "working",
+      "updated_at": "2026-12-15T12:13:15+09:00"
+    },
+    {
+      "number": 49453206588,
+      "title": "직원 작업 실행 · 이슈 #282",
+      "state": "working",
+      "updated_at": "2026-12-15T12:13:15+09:00"
+    },
+    {
       "number": 49453169537,
       "title": "자동 실행 · 이슈 #113",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-15T12:12:59+09:00"
     },
     {
@@ -159,24 +203,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-15T12:08:12+09:00"
-    },
-    {
-      "number": 49451870963,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-15T12:03:25+09:00"
-    },
-    {
-      "number": 49451590294,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-15T12:01:21+09:00"
-    },
-    {
-      "number": 49451177832,
-      "title": "자동 실행 · 이슈 #154",
-      "state": "done",
-      "updated_at": "2026-12-15T11:58:25+09:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:00:12+09:00",
+  "updated_at": "2026-12-16T08:03:14+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 8,
-    "open_prs": 2,
+    "open_prs": 3,
     "merged_prs": 97,
     "staff_working": 4,
     "staff_total": 6
@@ -51,14 +51,14 @@
       "title": "영상·클립",
       "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-16T07:59:53+09:00"
+      "updated_at": "2026-12-16T08:02:58+09:00"
     },
     {
       "number": 251,
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-16T07:59:51+09:00"
+      "updated_at": "2026-12-16T08:02:14+09:00"
     },
     {
       "number": 296,
@@ -126,6 +126,13 @@
   ],
   "reports": [
     {
+      "number": 301,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-16T08:02:54+09:00"
+    },
+    {
       "number": 289,
       "title": "영상·클립",
       "state": "review",
@@ -170,15 +177,27 @@
   ],
   "runs": [
     {
-      "number": 49669119488,
+      "number": 49669677978,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-16T08:03:04+09:00"
+    },
+    {
+      "number": 49669660228,
+      "title": "자동 실행 · 이슈 #300",
+      "state": "fail",
+      "updated_at": "2026-12-16T08:02:58+09:00"
+    },
+    {
+      "number": 49669119488,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-16T08:00:00+09:00"
     },
     {
       "number": 49669109619,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-16T07:59:57+09:00"
     },
     {
@@ -186,12 +205,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-16T07:55:49+09:00"
-    },
-    {
-      "number": 49667819774,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T07:52:30+09:00"
     }
   ]
 }

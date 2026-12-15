@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:28:21+09:00",
+  "updated_at": "2026-12-15T13:59:39+09:00",
   "staff": [
     {
       "id": "groq",
@@ -17,7 +17,7 @@
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #292 팩트·전략 작업 중"
+      "detail": "이슈 #282 팩트·전략 작업 중"
     },
     {
       "id": "gemini",
@@ -47,18 +47,18 @@
   },
   "issues": [
     {
+      "number": 282,
+      "title": "영상·클립",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-15T13:59:23+09:00"
+    },
+    {
       "number": 292,
       "title": "영상·클립",
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-15T12:20:34+09:00"
-    },
-    {
-      "number": 282,
-      "title": "영상·클립",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-15T12:20:07+09:00"
     },
     {
       "number": 287,
@@ -163,9 +163,15 @@
   ],
   "runs": [
     {
+      "number": 49467364171,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-15T13:59:29+09:00"
+    },
+    {
       "number": 49455223167,
       "title": "자동 실행 · 이슈 #282",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-15T12:28:11+09:00"
     },
     {
@@ -197,18 +203,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-15T12:22:26+09:00"
-    },
-    {
-      "number": 49454435630,
-      "title": "자동 실행 · 이슈 #291",
-      "state": "fail",
-      "updated_at": "2026-12-15T12:22:19+09:00"
-    },
-    {
-      "number": 49454208673,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-15T12:20:40+09:00"
     }
   ]
 }

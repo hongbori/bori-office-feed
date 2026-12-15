@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:47:58+09:00",
+  "updated_at": "2026-12-16T07:49:40+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 8,
-    "open_prs": 2,
+    "open_prs": 3,
     "merged_prs": 95,
     "staff_working": 4,
     "staff_total": 6
@@ -51,7 +51,7 @@
       "title": "일감 정리",
       "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-16T07:47:40+09:00"
+      "updated_at": "2026-12-16T07:49:25+09:00"
     },
     {
       "number": 296,
@@ -126,6 +126,13 @@
   ],
   "reports": [
     {
+      "number": 297,
+      "title": "일감 정리",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-16T07:49:21+09:00"
+    },
+    {
       "number": 289,
       "title": "영상·클립",
       "state": "review",
@@ -170,15 +177,27 @@
   ],
   "runs": [
     {
-      "number": 49666971656,
+      "number": 49667281020,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-16T07:49:30+09:00"
+    },
+    {
+      "number": 49667267631,
+      "title": "자동 실행 · 이슈 #281",
+      "state": "fail",
+      "updated_at": "2026-12-16T07:49:25+09:00"
+    },
+    {
+      "number": 49666971656,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-16T07:47:46+09:00"
     },
     {
       "number": 49666963688,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-16T07:47:43+09:00"
     },
     {
@@ -204,18 +223,6 @@
       "title": "자동 출근 배분",
       "state": "done",
       "updated_at": "2026-12-15T22:34:06+09:00"
-    },
-    {
-      "number": 49522018895,
-      "title": "자동 실행 · 이슈 #113",
-      "state": "done",
-      "updated_at": "2026-12-15T19:45:52+09:00"
-    },
-    {
-      "number": 49499733488,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-15T17:40:45+09:00"
     }
   ]
 }

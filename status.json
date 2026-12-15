@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:52:10+09:00",
+  "updated_at": "2026-12-16T07:52:42+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -35,30 +35,30 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 3건 검수 대기"
+      "detail": "초안 4건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 9,
-    "open_prs": 3,
+    "open_prs": 4,
     "merged_prs": 95,
     "staff_working": 5,
     "staff_total": 6
   },
   "issues": [
     {
+      "number": 298,
+      "title": "기획·분석",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-16T07:52:23+09:00"
+    },
+    {
       "number": 251,
       "title": "블로그 글",
       "state": "working",
       "staff": "",
       "updated_at": "2026-12-16T07:51:57+09:00"
-    },
-    {
-      "number": 298,
-      "title": "기획·분석",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-16T07:51:54+09:00"
     },
     {
       "number": 281,
@@ -133,6 +133,13 @@
   ],
   "reports": [
     {
+      "number": 299,
+      "title": "기획·분석",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-16T07:52:19+09:00"
+    },
+    {
       "number": 297,
       "title": "일감 정리",
       "state": "review",
@@ -184,21 +191,27 @@
   ],
   "runs": [
     {
-      "number": 49667729215,
+      "number": 49667819774,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-16T07:51:59+09:00"
+      "updated_at": "2026-12-16T07:52:30+09:00"
     },
     {
-      "number": 49667723160,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-16T07:51:57+09:00"
+      "number": 49667799770,
+      "title": "자동 실행 · 이슈 #298",
+      "state": "fail",
+      "updated_at": "2026-12-16T07:52:23+09:00"
+    },
+    {
+      "number": 49667729215,
+      "title": "자동 실행",
+      "state": "done",
+      "updated_at": "2026-12-16T07:51:59+09:00"
     },
     {
       "number": 49667722648,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-16T07:51:57+09:00"
     },
     {
@@ -224,12 +237,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-16T07:47:43+09:00"
-    },
-    {
-      "number": 49659100299,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T07:05:37+09:00"
     }
   ]
 }

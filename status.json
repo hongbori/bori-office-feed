@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:53:23+09:00",
+  "updated_at": "2026-12-16T08:53:46+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 9,
-    "open_prs": 2,
+    "open_prs": 3,
     "merged_prs": 100,
     "staff_working": 4,
     "staff_total": 6
@@ -51,7 +51,7 @@
       "title": "기획·분석",
       "state": "review",
       "staff": "gemini",
-      "updated_at": "2026-12-16T08:53:06+09:00"
+      "updated_at": "2026-12-16T08:53:29+09:00"
     },
     {
       "number": 309,
@@ -133,6 +133,13 @@
   ],
   "reports": [
     {
+      "number": 312,
+      "title": "기획·분석",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-16T08:53:26+09:00"
+    },
+    {
       "number": 289,
       "title": "영상·클립",
       "state": "review",
@@ -177,21 +184,27 @@
   ],
   "runs": [
     {
-      "number": 49678107581,
+      "number": 49678174649,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-16T08:53:10+09:00"
+      "updated_at": "2026-12-16T08:53:34+09:00"
     },
     {
-      "number": 49678102795,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-16T08:53:08+09:00"
+      "number": 49678161641,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-16T08:53:30+09:00"
+    },
+    {
+      "number": 49678107581,
+      "title": "자동 실행",
+      "state": "done",
+      "updated_at": "2026-12-16T08:53:10+09:00"
     },
     {
       "number": 49678102669,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-16T08:53:08+09:00"
     },
     {

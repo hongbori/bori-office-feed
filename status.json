@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:12:39+09:00",
+  "updated_at": "2026-12-16T08:12:51+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -188,12 +188,6 @@
       "title": "자동 실행",
       "state": "working",
       "updated_at": "2026-12-16T08:12:38+09:00"
-    },
-    {
-      "number": 49671342052,
-      "title": "자동 실행",
-      "state": "working",
-      "updated_at": "2026-12-16T08:12:28+09:00"
     },
     {
       "number": 49671325429,

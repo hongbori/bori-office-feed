@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:03:14+09:00",
+  "updated_at": "2026-12-16T08:10:03+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -11,16 +11,16 @@
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #251 팩트·전략 작업 중"
-    },
-    {
-      "id": "groq",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #300 작업 중"
+      "detail": "이슈 #282 팩트·전략 작업 중"
     },
     {
       "id": "gemini",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
+    },
+    {
+      "id": "groq",
       "status": "idle",
       "status_label": "대기",
       "detail": "지금 맡은 일감 없음"
@@ -35,23 +35,30 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 3건 검수 대기"
+      "detail": "초안 2건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 8,
-    "open_prs": 3,
-    "merged_prs": 97,
-    "staff_working": 4,
+    "open_issues": 7,
+    "open_prs": 2,
+    "merged_prs": 98,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
     {
-      "number": 300,
+      "number": 282,
       "title": "영상·클립",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-16T08:02:58+09:00"
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-16T08:09:43+09:00"
+    },
+    {
+      "number": 270,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-16T08:09:27+09:00"
     },
     {
       "number": 251,
@@ -66,13 +73,6 @@
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-16T07:12:32+09:00"
-    },
-    {
-      "number": 282,
-      "title": "영상·클립",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-15T19:45:49+09:00"
     },
     {
       "number": 292,
@@ -96,11 +96,11 @@
       "updated_at": "2026-12-14T21:19:30+09:00"
     },
     {
-      "number": 270,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-14T16:21:34+09:00"
+      "number": 300,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "groq",
+      "updated_at": "2026-12-16T08:09:48+09:00"
     },
     {
       "number": 298,
@@ -115,23 +115,9 @@
       "state": "done",
       "staff": "groq",
       "updated_at": "2026-12-16T07:55:39+09:00"
-    },
-    {
-      "number": 294,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "groq",
-      "updated_at": "2026-12-15T12:28:08+09:00"
     }
   ],
   "reports": [
-    {
-      "number": 301,
-      "title": "영상·클립",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-16T08:02:54+09:00"
-    },
     {
       "number": 289,
       "title": "영상·클립",
@@ -145,6 +131,13 @@
       "state": "review",
       "staff": "",
       "updated_at": "2026-12-14T13:20:04+09:00"
+    },
+    {
+      "number": 301,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "groq",
+      "updated_at": "2026-12-16T08:02:54+09:00"
     },
     {
       "number": 299,
@@ -166,20 +159,19 @@
       "state": "done",
       "staff": "",
       "updated_at": "2026-12-15T11:39:12+09:00"
-    },
-    {
-      "number": 279,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-14T19:10:38+09:00"
     }
   ],
   "runs": [
     {
-      "number": 49669677978,
+      "number": 49670878816,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-16T08:09:51+09:00"
+    },
+    {
+      "number": 49669677978,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-16T08:03:04+09:00"
     },
     {

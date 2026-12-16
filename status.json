@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:07:53+09:00",
+  "updated_at": "2026-12-16T11:10:20+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -8,22 +8,22 @@
       "detail": "이슈 #313 작업 중"
     },
     {
-      "id": "openrouter",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #315 작업 중"
-    },
-    {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #302 팩트·전략 작업 중"
     },
     {
-      "id": "groq",
+      "id": "openrouter",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #322 작업 중"
+    },
+    {
+      "id": "groq",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "hermes",
@@ -35,14 +35,14 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 4건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 9,
-    "open_prs": 4,
+    "open_prs": 3,
     "merged_prs": 102,
-    "staff_working": 5,
+    "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
@@ -50,8 +50,8 @@
       "number": 322,
       "title": "영상·클립",
       "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-16T11:07:35+09:00"
+      "staff": "openrouter",
+      "updated_at": "2026-12-16T11:10:04+09:00"
     },
     {
       "number": 302,
@@ -133,13 +133,6 @@
   ],
   "reports": [
     {
-      "number": 323,
-      "title": "영상·클립",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-16T11:07:31+09:00"
-    },
-    {
       "number": 320,
       "title": "블로그 글",
       "state": "review",
@@ -191,9 +184,21 @@
   ],
   "runs": [
     {
-      "number": 49698737747,
+      "number": 49699084034,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-16T11:10:08+09:00"
+    },
+    {
+      "number": 49699077883,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-16T11:10:05+09:00"
+    },
+    {
+      "number": 49698737747,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-16T11:07:40+09:00"
     },
     {
@@ -219,24 +224,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-16T11:01:36+09:00"
-    },
-    {
-      "number": 49697403106,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T10:58:42+09:00"
-    },
-    {
-      "number": 49697371966,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-16T10:58:27+09:00"
-    },
-    {
-      "number": 49695207896,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T10:43:14+09:00"
     }
   ]
 }

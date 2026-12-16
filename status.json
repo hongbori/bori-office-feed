@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:18:48+09:00",
+  "updated_at": "2026-12-16T16:21:13+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 9,
-    "open_prs": 2,
+    "open_prs": 3,
     "merged_prs": 103,
     "staff_working": 5,
     "staff_total": 6
@@ -51,7 +51,7 @@
       "title": "영상·클립",
       "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-16T16:18:28+09:00"
+      "updated_at": "2026-12-16T16:20:55+09:00"
     },
     {
       "number": 325,
@@ -133,6 +133,13 @@
   ],
   "reports": [
     {
+      "number": 327,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-16T16:20:50+09:00"
+    },
+    {
       "number": 320,
       "title": "블로그 글",
       "state": "review",
@@ -177,15 +184,27 @@
   ],
   "runs": [
     {
-      "number": 49742544016,
+      "number": 49742917134,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-16T16:21:00+09:00"
+    },
+    {
+      "number": 49742898411,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-16T16:20:53+09:00"
+    },
+    {
+      "number": 49742544016,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-16T16:18:34+09:00"
     },
     {
       "number": 49742538129,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-16T16:18:32+09:00"
     },
     {
@@ -211,12 +230,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-16T13:06:04+09:00"
-    },
-    {
-      "number": 49715217853,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T13:04:32+09:00"
     }
   ]
 }

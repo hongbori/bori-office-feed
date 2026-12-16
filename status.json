@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:01:48+09:00",
+  "updated_at": "2026-12-16T11:06:05+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -14,16 +14,16 @@
       "detail": "이슈 #315 작업 중"
     },
     {
+      "id": "groq",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #322 작업 중"
+    },
+    {
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #321 팩트·전략 작업 중"
-    },
-    {
-      "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "detail": "이슈 #302 팩트·전략 작업 중"
     },
     {
       "id": "hermes",
@@ -39,13 +39,27 @@
     }
   ],
   "kpi": {
-    "open_issues": 8,
+    "open_issues": 9,
     "open_prs": 3,
     "merged_prs": 102,
-    "staff_working": 4,
+    "staff_working": 5,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 302,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-16T11:05:55+09:00"
+    },
+    {
+      "number": 322,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-16T11:05:45+09:00"
+    },
     {
       "number": 321,
       "title": "일감 정리",
@@ -80,13 +94,6 @@
       "state": "review",
       "staff": "gemini",
       "updated_at": "2026-12-16T09:23:28+09:00"
-    },
-    {
-      "number": 302,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-16T08:15:32+09:00"
     },
     {
       "number": 296,
@@ -177,9 +184,21 @@
   ],
   "runs": [
     {
-      "number": 49697836188,
+      "number": 49698472832,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-16T11:05:53+09:00"
+    },
+    {
+      "number": 49698464174,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-16T11:05:49+09:00"
+    },
+    {
+      "number": 49697836188,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-16T11:01:36+09:00"
     },
     {
@@ -205,18 +224,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-16T10:38:05+09:00"
-    },
-    {
-      "number": 49693733034,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T10:33:09+09:00"
-    },
-    {
-      "number": 49693233973,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T10:29:51+09:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:43:46+09:00",
+  "updated_at": "2026-12-17T08:54:47+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -17,7 +17,7 @@
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #329 팩트·전략 작업 중"
+      "detail": "이슈 #328 팩트·전략 작업 중"
     },
     {
       "id": "groq",
@@ -47,18 +47,25 @@
   },
   "issues": [
     {
+      "number": 328,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-17T08:54:23+09:00"
+    },
+    {
+      "number": 325,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-17T08:50:00+09:00"
+    },
+    {
       "number": 329,
       "title": "영상·클립",
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-17T08:42:22+09:00"
-    },
-    {
-      "number": 328,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-17T08:36:23+09:00"
     },
     {
       "number": 302,
@@ -73,13 +80,6 @@
       "state": "working",
       "staff": "aside",
       "updated_at": "2026-12-17T08:36:20+09:00"
-    },
-    {
-      "number": 325,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-17T08:36:19+09:00"
     },
     {
       "number": 315,
@@ -170,9 +170,15 @@
   ],
   "runs": [
     {
-      "number": 49934357924,
+      "number": 49936140774,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-17T08:54:31+09:00"
+    },
+    {
+      "number": 49934357924,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-17T08:43:26+09:00"
     },
     {
@@ -192,18 +198,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-17T08:36:30+09:00"
-    },
-    {
-      "number": 49880145541,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-17T04:06:20+09:00"
-    },
-    {
-      "number": 49800650171,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-16T21:50:24+09:00"
     }
   ]
 }

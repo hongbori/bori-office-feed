@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:23:29+09:00",
+  "updated_at": "2026-12-16T09:23:46+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -51,7 +51,7 @@
       "title": "영상·클립",
       "state": "review",
       "staff": "gemini",
-      "updated_at": "2026-12-16T09:23:27+09:00"
+      "updated_at": "2026-12-16T09:23:28+09:00"
     },
     {
       "number": 315,
@@ -177,6 +177,12 @@
   ],
   "runs": [
     {
+      "number": 49682918556,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-16T09:23:33+09:00"
+    },
+    {
       "number": 49682906905,
       "title": "자동 실행",
       "state": "fail",
@@ -185,13 +191,13 @@
     {
       "number": 49682860333,
       "title": "자동 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-16T09:23:10+09:00"
     },
     {
       "number": 49682855350,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-16T09:23:09+09:00"
     },
     {
@@ -214,12 +220,6 @@
     },
     {
       "number": 49682754166,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-16T09:22:31+09:00"
-    },
-    {
-      "number": 49682752347,
       "title": "직원 작업 실행",
       "state": "working",
       "updated_at": "2026-12-16T09:22:31+09:00"

@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-17T10:04:44+09:00",
+  "updated_at": "2026-12-17T10:28:44+09:00",
   "staff": [
     {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #332 작업 중"
+      "detail": "이슈 #313 작업 중"
     },
     {
       "id": "openrouter",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #331 작업 중"
+      "detail": "이슈 #315 작업 중"
     },
     {
       "id": "aside",
@@ -39,7 +39,7 @@
     }
   ],
   "kpi": {
-    "open_issues": 10,
+    "open_issues": 8,
     "open_prs": 2,
     "merged_prs": 104,
     "staff_working": 4,
@@ -47,39 +47,25 @@
   },
   "issues": [
     {
-      "number": 330,
-      "title": "영상·클립",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-17T10:04:20+09:00"
-    },
-    {
       "number": 335,
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-17T10:01:00+09:00"
+      "updated_at": "2026-12-17T10:15:20+09:00"
     },
     {
       "number": 296,
       "title": "블로그 글",
       "state": "working",
       "staff": "aside",
-      "updated_at": "2026-12-17T10:00:54+09:00"
+      "updated_at": "2026-12-17T10:15:18+09:00"
     },
     {
-      "number": 331,
-      "title": "자동화 작업",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-17T09:24:59+09:00"
-    },
-    {
-      "number": 332,
-      "title": "자동화 작업",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-17T09:24:12+09:00"
+      "number": 330,
+      "title": "영상·클립",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-17T10:04:20+09:00"
     },
     {
       "number": 329,
@@ -117,25 +103,25 @@
       "updated_at": "2026-12-15T12:16:08+09:00"
     },
     {
+      "number": 331,
+      "title": "자동화 작업",
+      "state": "done",
+      "staff": "openrouter",
+      "updated_at": "2026-12-17T10:28:22+09:00"
+    },
+    {
+      "number": 332,
+      "title": "자동화 작업",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-17T10:28:20+09:00"
+    },
+    {
       "number": 325,
       "title": "일감 정리",
       "state": "done",
       "staff": "",
       "updated_at": "2026-12-17T09:10:23+09:00"
-    },
-    {
-      "number": 328,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "aside",
-      "updated_at": "2026-12-17T08:56:34+09:00"
-    },
-    {
-      "number": 318,
-      "title": "일감 정리",
-      "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-17T04:06:16+09:00"
     }
   ],
   "reports": [
@@ -184,9 +170,15 @@
   ],
   "runs": [
     {
-      "number": 49947255813,
+      "number": 49950884936,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-17T10:28:24+09:00"
+    },
+    {
+      "number": 49947255813,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-17T10:04:21+09:00"
     },
     {
@@ -218,12 +210,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-17T09:28:21+09:00"
-    },
-    {
-      "number": 49941096956,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-17T09:25:05+09:00"
     }
   ]
 }

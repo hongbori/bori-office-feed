@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-18T08:25:52+09:00",
+  "updated_at": "2026-12-18T08:26:19+09:00",
   "staff": [
-    {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #338 작업 중"
-    },
     {
       "id": "openrouter",
       "status": "working",
@@ -18,6 +12,12 @@
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #337 작업 중"
+    },
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #338 작업 중"
     },
     {
       "id": "hermes",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 8,
-    "open_prs": 2,
+    "open_prs": 3,
     "merged_prs": 104,
     "staff_working": 4,
     "staff_total": 6
@@ -51,7 +51,7 @@
       "title": "영상·클립",
       "state": "review",
       "staff": "gemini",
-      "updated_at": "2026-12-18T08:25:23+09:00"
+      "updated_at": "2026-12-18T08:26:00+09:00"
     },
     {
       "number": 337,
@@ -126,6 +126,13 @@
   ],
   "reports": [
     {
+      "number": 339,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-18T08:25:56+09:00"
+    },
+    {
       "number": 320,
       "title": "블로그 글",
       "state": "review",
@@ -170,15 +177,27 @@
   ],
   "runs": [
     {
-      "number": 50182857114,
+      "number": 50182947779,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-18T08:26:05+09:00"
+    },
+    {
+      "number": 50182935175,
+      "title": "자동 실행 · 이슈 #338",
+      "state": "fail",
+      "updated_at": "2026-12-18T08:26:00+09:00"
+    },
+    {
+      "number": 50182857114,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-18T08:25:30+09:00"
     },
     {
       "number": 50182849444,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-18T08:25:27+09:00"
     },
     {

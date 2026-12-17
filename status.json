@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:04:48+09:00",
+  "updated_at": "2026-12-17T13:07:33+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -14,12 +14,6 @@
       "detail": "이슈 #315 작업 중"
     },
     {
-      "id": "aside",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #335 팩트·전략 작업 중"
-    },
-    {
       "id": "groq",
       "status": "idle",
       "status_label": "대기",
@@ -32,6 +26,12 @@
       "detail": "PC에서 블로그 발행 · PR 검수 · 우선 응모 대기"
     },
     {
+      "id": "aside",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "PC에서 팩트 검증 · SEO 전략 대기"
+    },
+    {
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
@@ -42,7 +42,7 @@
     "open_issues": 7,
     "open_prs": 2,
     "merged_prs": 104,
-    "staff_working": 4,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
@@ -50,8 +50,15 @@
       "number": 335,
       "title": "블로그 글",
       "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-17T13:04:24+09:00"
+      "staff": "",
+      "updated_at": "2026-12-17T13:07:16+09:00"
+    },
+    {
+      "number": 302,
+      "title": "일감 정리",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-17T13:07:13+09:00"
     },
     {
       "number": 330,
@@ -66,13 +73,6 @@
       "state": "working",
       "staff": "",
       "updated_at": "2026-12-17T09:18:29+09:00"
-    },
-    {
-      "number": 302,
-      "title": "일감 정리",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-17T09:10:46+09:00"
     },
     {
       "number": 315,
@@ -163,9 +163,15 @@
   ],
   "runs": [
     {
-      "number": 49972716552,
+      "number": 49973106751,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-17T13:07:17+09:00"
+    },
+    {
+      "number": 49972716552,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-17T13:04:29+09:00"
     },
     {
@@ -203,12 +209,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-17T10:00:26+09:00"
-    },
-    {
-      "number": 49945480679,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-17T09:52:50+09:00"
     }
   ]
 }

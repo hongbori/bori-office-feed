@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-18T08:27:37+09:00",
+  "updated_at": "2026-12-18T08:28:59+09:00",
   "staff": [
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #313 작업 중"
+    },
     {
       "id": "openrouter",
       "status": "working",
@@ -8,16 +14,10 @@
       "detail": "이슈 #336 작업 중"
     },
     {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #338 작업 중"
-    },
-    {
       "id": "groq",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #337 작업 중"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "지금 맡은 일감 없음"
     },
     {
       "id": "hermes",
@@ -35,31 +35,17 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 4건 검수 대기"
+      "detail": "초안 2건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 8,
-    "open_prs": 4,
-    "merged_prs": 104,
-    "staff_working": 4,
+    "open_issues": 6,
+    "open_prs": 2,
+    "merged_prs": 106,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
-    {
-      "number": 337,
-      "title": "영상·클립",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-18T08:27:09+09:00"
-    },
-    {
-      "number": 338,
-      "title": "영상·클립",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-18T08:26:00+09:00"
-    },
     {
       "number": 336,
       "title": "자동화 작업",
@@ -103,42 +89,28 @@
       "updated_at": "2026-12-15T12:16:08+09:00"
     },
     {
+      "number": 337,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "groq",
+      "updated_at": "2026-12-18T08:28:35+09:00"
+    },
+    {
+      "number": 338,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-18T08:28:31+09:00"
+    },
+    {
       "number": 302,
       "title": "일감 정리",
       "state": "done",
       "staff": "",
       "updated_at": "2026-12-17T13:46:59+09:00"
-    },
-    {
-      "number": 335,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "",
-      "updated_at": "2026-12-17T13:21:21+09:00"
-    },
-    {
-      "number": 296,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "aside",
-      "updated_at": "2026-12-17T10:48:14+09:00"
     }
   ],
   "reports": [
-    {
-      "number": 340,
-      "title": "영상·클립",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2026-12-18T08:27:05+09:00"
-    },
-    {
-      "number": 339,
-      "title": "영상·클립",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-18T08:25:56+09:00"
-    },
     {
       "number": 320,
       "title": "블로그 글",
@@ -154,6 +126,20 @@
       "updated_at": "2026-12-15T12:16:03+09:00"
     },
     {
+      "number": 340,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "groq",
+      "updated_at": "2026-12-18T08:27:05+09:00"
+    },
+    {
+      "number": 339,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "gemini",
+      "updated_at": "2026-12-18T08:25:56+09:00"
+    },
+    {
       "number": 327,
       "title": "영상·클립",
       "state": "done",
@@ -166,27 +152,19 @@
       "state": "done",
       "staff": "openrouter",
       "updated_at": "2026-12-16T11:12:25+09:00"
-    },
-    {
-      "number": 319,
-      "title": "기획·분석",
-      "state": "done",
-      "staff": "groq",
-      "updated_at": "2026-12-16T09:23:52+09:00"
-    },
-    {
-      "number": 312,
-      "title": "기획·분석",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-16T08:53:26+09:00"
     }
   ],
   "runs": [
     {
-      "number": 50183131880,
+      "number": 50183348749,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-18T08:28:38+09:00"
+    },
+    {
+      "number": 50183131880,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-18T08:27:15+09:00"
     },
     {
@@ -218,12 +196,6 @@
       "title": "직원 작업 실행",
       "state": "done",
       "updated_at": "2026-12-18T08:25:27+09:00"
-    },
-    {
-      "number": 50182845649,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T08:25:26+09:00"
     }
   ]
 }

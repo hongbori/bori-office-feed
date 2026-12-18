@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:15:54+09:00",
+  "updated_at": "2026-12-18T09:25:25+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -17,7 +17,7 @@
       "id": "aside",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #342 팩트·전략 작업 중"
+      "detail": "이슈 #343 팩트·전략 작업 중"
     },
     {
       "id": "groq",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 7,
+    "open_issues": 8,
     "open_prs": 2,
     "merged_prs": 106,
     "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 343,
+      "title": "영상·클립",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-18T09:24:47+09:00"
+    },
     {
       "number": 342,
       "title": "블로그 글",
@@ -163,9 +170,15 @@
   ],
   "runs": [
     {
-      "number": 50190634987,
+      "number": 50192097298,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-18T09:25:01+09:00"
+    },
+    {
+      "number": 50190634987,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-18T09:15:25+09:00"
     },
     {
@@ -173,12 +186,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-18T09:05:51+09:00"
-    },
-    {
-      "number": 50183348749,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T08:28:38+09:00"
     }
   ]
 }

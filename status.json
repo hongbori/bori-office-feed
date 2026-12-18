@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:00:50+09:00",
+  "updated_at": "2026-12-18T15:14:22+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -39,7 +39,7 @@
     }
   ],
   "kpi": {
-    "open_issues": 8,
+    "open_issues": 7,
     "open_prs": 1,
     "merged_prs": 107,
     "staff_working": 4,
@@ -52,13 +52,6 @@
       "state": "working",
       "staff": "",
       "updated_at": "2026-12-18T15:00:27+09:00"
-    },
-    {
-      "number": 351,
-      "title": "영상·클립",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-18T10:54:43+09:00"
     },
     {
       "number": 343,
@@ -103,6 +96,13 @@
       "updated_at": "2026-12-16T09:23:28+09:00"
     },
     {
+      "number": 351,
+      "title": "영상·클립",
+      "state": "done",
+      "staff": "",
+      "updated_at": "2026-12-18T15:13:56+09:00"
+    },
+    {
       "number": 347,
       "title": "영상·클립",
       "state": "done",
@@ -115,13 +115,6 @@
       "state": "done",
       "staff": "groq",
       "updated_at": "2026-12-18T10:13:34+09:00"
-    },
-    {
-      "number": 345,
-      "title": "블로그 글",
-      "state": "done",
-      "staff": "gemini",
-      "updated_at": "2026-12-18T10:13:27+09:00"
     }
   ],
   "reports": [
@@ -163,9 +156,15 @@
   ],
   "runs": [
     {
-      "number": 50236510105,
+      "number": 50238313655,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-18T15:13:59+09:00"
+    },
+    {
+      "number": 50236510105,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-18T15:00:27+09:00"
     },
     {
@@ -203,12 +202,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-18T10:21:03+09:00"
-    },
-    {
-      "number": 50199312766,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T10:13:38+09:00"
     }
   ]
 }

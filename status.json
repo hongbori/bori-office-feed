@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:11:12+09:00",
+  "updated_at": "2026-12-18T21:47:04+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -47,18 +47,25 @@
   },
   "issues": [
     {
-      "number": 352,
-      "title": "블로그 글",
+      "number": 330,
+      "title": "영상·클립",
       "state": "working",
-      "staff": "gemini",
-      "updated_at": "2026-12-18T17:05:37+09:00"
+      "staff": "",
+      "updated_at": "2026-12-18T19:04:40+09:00"
     },
     {
       "number": 343,
       "title": "영상·클립",
       "state": "working",
       "staff": "",
-      "updated_at": "2026-12-18T17:05:33+09:00"
+      "updated_at": "2026-12-18T17:13:13+09:00"
+    },
+    {
+      "number": 352,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "gemini",
+      "updated_at": "2026-12-18T17:05:37+09:00"
     },
     {
       "number": 329,
@@ -80,13 +87,6 @@
       "state": "working",
       "staff": "openrouter",
       "updated_at": "2026-12-18T07:25:56+09:00"
-    },
-    {
-      "number": 330,
-      "title": "영상·클립",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-17T10:04:20+09:00"
     },
     {
       "number": 315,
@@ -163,9 +163,27 @@
   ],
   "runs": [
     {
-      "number": 50253650585,
+      "number": 50298304897,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-18T21:47:03+09:00"
+    },
+    {
+      "number": 50298245437,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-18T21:46:40+09:00"
+    },
+    {
+      "number": 50298240538,
+      "title": "자동 출근 배분",
+      "state": "done",
+      "updated_at": "2026-12-18T21:46:38+09:00"
+    },
+    {
+      "number": 50253650585,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-18T17:05:52+09:00"
     },
     {
@@ -191,24 +209,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-18T15:00:27+09:00"
-    },
-    {
-      "number": 50236339183,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T14:59:08+09:00"
-    },
-    {
-      "number": 50205052542,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T10:54:44+09:00"
-    },
-    {
-      "number": 50204526755,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T10:50:45+09:00"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T09:43:35+09:00",
+  "updated_at": "2026-12-18T10:09:58+09:00",
   "staff": [
     {
       "id": "gemini",
       "status": "working",
       "status_label": "작업 중",
-      "detail": "이슈 #344 작업 중"
+      "detail": "이슈 #345 작업 중"
     },
     {
       "id": "openrouter",
@@ -14,10 +14,16 @@
       "detail": "이슈 #336 작업 중"
     },
     {
+      "id": "aside",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #343 팩트·전략 작업 중"
+    },
+    {
       "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #346 작업 중"
     },
     {
       "id": "hermes",
@@ -26,39 +32,47 @@
       "detail": "PC에서 블로그 발행 · PR 검수 · 우선 응모 대기"
     },
     {
-      "id": "aside",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "PC에서 팩트 검증 · SEO 전략 대기"
-    },
-    {
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
-    "open_issues": 7,
-    "open_prs": 2,
+    "open_issues": 9,
+    "open_prs": 1,
     "merged_prs": 106,
-    "staff_working": 3,
+    "staff_working": 5,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 346,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-18T10:09:54+09:00"
+    },
+    {
+      "number": 345,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-18T10:09:52+09:00"
+    },
+    {
+      "number": 343,
+      "title": "영상·클립",
+      "state": "working",
+      "staff": "aside",
+      "updated_at": "2026-12-18T10:09:28+09:00"
+    },
     {
       "number": 344,
       "title": "블로그 글",
       "state": "review",
       "staff": "gemini",
       "updated_at": "2026-12-18T09:33:09+09:00"
-    },
-    {
-      "number": 343,
-      "title": "영상·클립",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-18T09:31:22+09:00"
     },
     {
       "number": 336,
@@ -119,13 +133,6 @@
   ],
   "reports": [
     {
-      "number": 320,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-16T09:24:58+09:00"
-    },
-    {
       "number": 289,
       "title": "일감 정리",
       "state": "review",
@@ -163,22 +170,52 @@
   ],
   "runs": [
     {
-      "number": 50194877721,
+      "number": 50198781605,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-18T10:09:57+09:00"
+    },
+    {
+      "number": 50198781557,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-18T09:43:16+09:00"
+      "updated_at": "2026-12-18T10:09:57+09:00"
     },
     {
-      "number": 50194565102,
+      "number": 50198781530,
       "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T09:41:11+09:00"
+      "state": "working",
+      "updated_at": "2026-12-18T10:09:57+09:00"
     },
     {
-      "number": 50193370168,
+      "number": 50198781484,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-18T10:09:57+09:00"
+    },
+    {
+      "number": 50198781467,
       "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T09:33:16+09:00"
+      "state": "working",
+      "updated_at": "2026-12-18T10:09:57+09:00"
+    },
+    {
+      "number": 50198781191,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-18T10:09:57+09:00"
+    },
+    {
+      "number": 50198781171,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-18T10:09:57+09:00"
+    },
+    {
+      "number": 50198780803,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-18T10:09:57+09:00"
     }
   ]
 }

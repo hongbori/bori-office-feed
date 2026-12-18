@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:33:32+09:00",
+  "updated_at": "2026-12-18T09:41:32+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -14,12 +14,6 @@
       "detail": "이슈 #336 작업 중"
     },
     {
-      "id": "aside",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #342 팩트·전략 작업 중"
-    },
-    {
       "id": "groq",
       "status": "idle",
       "status_label": "대기",
@@ -32,6 +26,12 @@
       "detail": "PC에서 블로그 발행 · PR 검수 · 우선 응모 대기"
     },
     {
+      "id": "aside",
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "PC에서 팩트 검증 · SEO 전략 대기"
+    },
+    {
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
@@ -42,30 +42,30 @@
     "open_issues": 9,
     "open_prs": 2,
     "merged_prs": 106,
-    "staff_working": 4,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 342,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-18T09:41:06+09:00"
+    },
+    {
+      "number": 341,
+      "title": "블로그 글",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-18T09:40:59+09:00"
+    },
     {
       "number": 344,
       "title": "블로그 글",
       "state": "review",
       "staff": "gemini",
       "updated_at": "2026-12-18T09:33:09+09:00"
-    },
-    {
-      "number": 342,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-18T09:33:08+09:00"
-    },
-    {
-      "number": 341,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "aside",
-      "updated_at": "2026-12-18T09:33:06+09:00"
     },
     {
       "number": 343,
@@ -177,16 +177,16 @@
   ],
   "runs": [
     {
-      "number": 50193370168,
+      "number": 50194565102,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-18T09:33:16+09:00"
+      "updated_at": "2026-12-18T09:41:11+09:00"
     },
     {
-      "number": 50193125231,
+      "number": 50193370168,
       "title": "자동 실행",
       "state": "done",
-      "updated_at": "2026-12-18T09:31:41+09:00"
+      "updated_at": "2026-12-18T09:33:16+09:00"
     }
   ]
 }

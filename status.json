@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:47:30+09:00",
+  "updated_at": "2026-12-19T08:36:37+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -15,9 +15,9 @@
     },
     {
       "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #353 작업 중"
     },
     {
       "id": "hermes",
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 8,
+    "open_issues": 9,
     "open_prs": 1,
     "merged_prs": 107,
-    "staff_working": 3,
+    "staff_working": 4,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 353,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-19T08:36:06+09:00"
+    },
     {
       "number": 330,
       "title": "영상·클립",
@@ -163,9 +170,27 @@
   ],
   "runs": [
     {
-      "number": 50298304897,
+      "number": 50411563781,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-19T08:36:12+09:00"
+    },
+    {
+      "number": 50411556959,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-19T08:36:09+09:00"
+    },
+    {
+      "number": 50411556431,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-19T08:36:09+09:00"
+    },
+    {
+      "number": 50298304897,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-18T21:47:03+09:00"
     },
     {
@@ -179,36 +204,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2026-12-18T17:05:52+09:00"
-    },
-    {
-      "number": 50243539332,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T15:52:54+09:00"
-    },
-    {
-      "number": 50243484037,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-18T15:52:29+09:00"
-    },
-    {
-      "number": 50238313655,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T15:13:59+09:00"
-    },
-    {
-      "number": 50236510105,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T15:00:27+09:00"
-    },
-    {
-      "number": 50236339183,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-18T14:59:08+09:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:59:24+09:00",
+  "updated_at": "2026-12-19T21:41:41+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -47,6 +47,13 @@
   },
   "issues": [
     {
+      "number": 343,
+      "title": "영상·클립",
+      "state": "working",
+      "staff": "",
+      "updated_at": "2026-12-19T19:04:52+09:00"
+    },
+    {
       "number": 366,
       "title": "영상·클립",
       "state": "review",
@@ -73,13 +80,6 @@
       "state": "working",
       "staff": "",
       "updated_at": "2026-12-18T19:04:40+09:00"
-    },
-    {
-      "number": 343,
-      "title": "영상·클립",
-      "state": "working",
-      "staff": "",
-      "updated_at": "2026-12-18T17:13:13+09:00"
     },
     {
       "number": 329,
@@ -163,9 +163,27 @@
   ],
   "runs": [
     {
-      "number": 50473568490,
+      "number": 50488659518,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-19T21:41:40+09:00"
+    },
+    {
+      "number": 50488610281,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-19T21:41:09+09:00"
+    },
+    {
+      "number": 50488607090,
+      "title": "자동 출근 배분",
+      "state": "done",
+      "updated_at": "2026-12-19T21:41:08+09:00"
+    },
+    {
+      "number": 50473568490,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-19T18:58:56+09:00"
     },
     {
@@ -191,18 +209,6 @@
       "title": "자동 실행",
       "state": "fail",
       "updated_at": "2026-12-19T18:56:34+09:00"
-    },
-    {
-      "number": 50473331417,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-19T18:56:06+09:00"
-    },
-    {
-      "number": 50473287174,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-19T18:55:36+09:00"
     }
   ]
 }

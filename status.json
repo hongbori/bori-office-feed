@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:54:19+09:00",
+  "updated_at": "2026-12-22T07:56:21+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -33,16 +33,16 @@
     },
     {
       "id": "bori",
-      "status": "working",
-      "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "새 일감 살피는 중"
     }
   ],
   "kpi": {
     "open_issues": 1,
-    "open_prs": 1,
+    "open_prs": 0,
     "merged_prs": 126,
-    "staff_working": 2,
+    "staff_working": 1,
     "staff_total": 6
   },
   "issues": [
@@ -77,13 +77,6 @@
   ],
   "reports": [
     {
-      "number": 403,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2026-12-22T07:53:13+09:00"
-    },
-    {
       "number": 402,
       "title": "블로그 글",
       "state": "done",
@@ -114,9 +107,15 @@
   ],
   "runs": [
     {
-      "number": 50919123879,
+      "number": 50919481329,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-22T07:55:24+09:00"
+    },
+    {
+      "number": 50919123879,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-22T07:53:24+09:00"
     },
     {

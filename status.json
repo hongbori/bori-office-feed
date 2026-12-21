@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-21T21:55:50+09:00",
+  "updated_at": "2026-12-22T07:49:58+09:00",
   "staff": [
-    {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #398 작업 중"
-    },
     {
       "id": "groq",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #399 작업 중"
+    },
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #398 작업 중"
     },
     {
       "id": "openrouter",
@@ -33,39 +33,39 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 2건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 3,
-    "open_prs": 0,
+    "open_prs": 2,
     "merged_prs": 124,
-    "staff_working": 2,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
     {
+      "number": 397,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-22T07:49:56+09:00"
+    },
+    {
       "number": 399,
       "title": "블로그 글",
-      "state": "working",
+      "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-21T17:14:29+09:00"
+      "updated_at": "2026-12-22T07:49:11+09:00"
     },
     {
       "number": 398,
       "title": "기획·분석",
-      "state": "working",
+      "state": "review",
       "staff": "gemini",
-      "updated_at": "2026-12-21T17:14:27+09:00"
-    },
-    {
-      "number": 397,
-      "title": "블로그 글",
-      "state": "working",
-      "staff": "gemini",
-      "updated_at": "2026-12-21T09:39:29+09:00"
+      "updated_at": "2026-12-22T07:49:09+09:00"
     },
     {
       "number": 394,
@@ -90,6 +90,20 @@
     }
   ],
   "reports": [
+    {
+      "number": 401,
+      "title": "기획·분석",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-22T07:49:55+09:00"
+    },
+    {
+      "number": 400,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-22T07:49:53+09:00"
+    },
     {
       "number": 396,
       "title": "블로그 글",
@@ -121,9 +135,39 @@
   ],
   "runs": [
     {
-      "number": 50805229436,
+      "number": 50918508629,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-22T07:49:56+09:00"
+    },
+    {
+      "number": 50918389615,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-22T07:49:15+09:00"
+    },
+    {
+      "number": 50918384378,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-22T07:49:13+09:00"
+    },
+    {
+      "number": 50918379924,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-22T07:49:11+09:00"
+    },
+    {
+      "number": 50918377479,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-22T07:49:11+09:00"
+    },
+    {
+      "number": 50805229436,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-21T21:55:06+09:00"
     },
     {
@@ -137,36 +181,6 @@
       "title": "자동 출근 배분",
       "state": "done",
       "updated_at": "2026-12-21T21:54:16+09:00"
-    },
-    {
-      "number": 50758171060,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-21T17:14:35+09:00"
-    },
-    {
-      "number": 50750070132,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-21T16:18:26+09:00"
-    },
-    {
-      "number": 50749923012,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-21T16:17:22+09:00"
-    },
-    {
-      "number": 50712886147,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-21T11:14:38+09:00"
-    },
-    {
-      "number": 50712772546,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-21T11:13:39+09:00"
     }
   ]
 }

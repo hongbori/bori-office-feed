@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:41:30+09:00",
+  "updated_at": "2026-12-28T15:22:22+09:00",
   "staff": [
     {
       "id": "openrouter",
@@ -33,16 +33,16 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 3건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 3,
-    "open_prs": 0,
+    "open_prs": 3,
     "merged_prs": 134,
-    "staff_working": 2,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
@@ -51,21 +51,21 @@
       "title": "블로그 글",
       "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-28T14:37:58+09:00"
+      "updated_at": "2026-12-28T15:21:10+09:00"
     },
     {
       "number": 426,
       "title": "기획·분석",
       "state": "review",
       "staff": "openrouter",
-      "updated_at": "2026-12-28T14:37:56+09:00"
+      "updated_at": "2026-12-28T15:21:02+09:00"
     },
     {
       "number": 421,
       "title": "기획·분석",
       "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-28T14:35:07+09:00"
+      "updated_at": "2026-12-28T15:20:58+09:00"
     },
     {
       "number": 425,
@@ -90,6 +90,27 @@
     }
   ],
   "reports": [
+    {
+      "number": 431,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-28T15:21:07+09:00"
+    },
+    {
+      "number": 430,
+      "title": "기획·분석",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-28T15:20:58+09:00"
+    },
+    {
+      "number": 429,
+      "title": "기획·분석",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-28T15:20:52+09:00"
+    },
     {
       "number": 428,
       "title": "영상·클립",
@@ -121,22 +142,52 @@
   ],
   "runs": [
     {
-      "number": 52233387507,
+      "number": 52238673833,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-28T14:40:22+09:00"
+      "updated_at": "2026-12-28T15:21:15+09:00"
     },
     {
-      "number": 52233175865,
-      "title": "자동 실행 · 이슈 #425",
+      "number": 52238662425,
+      "title": "자동 실행",
       "state": "fail",
-      "updated_at": "2026-12-28T14:38:45+09:00"
+      "updated_at": "2026-12-28T15:21:09+09:00"
     },
     {
-      "number": 52233072430,
+      "number": 52238645905,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-28T15:21:02+09:00"
+    },
+    {
+      "number": 52238631852,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-28T15:20:56+09:00"
+    },
+    {
+      "number": 52238517846,
       "title": "직원 작업 실행",
       "state": "done",
-      "updated_at": "2026-12-28T14:37:57+09:00"
+      "updated_at": "2026-12-28T15:20:06+09:00"
+    },
+    {
+      "number": 52238496510,
+      "title": "직원 작업 실행",
+      "state": "done",
+      "updated_at": "2026-12-28T15:19:57+09:00"
+    },
+    {
+      "number": 52238476750,
+      "title": "직원 작업 실행",
+      "state": "done",
+      "updated_at": "2026-12-28T15:19:48+09:00"
+    },
+    {
+      "number": 52233387507,
+      "title": "자동 실행",
+      "state": "done",
+      "updated_at": "2026-12-28T14:40:22+09:00"
     }
   ]
 }

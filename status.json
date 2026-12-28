@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:38:29+09:00",
+  "updated_at": "2026-12-28T10:39:36+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -114,27 +114,21 @@
   ],
   "runs": [
     {
+      "number": 52203661944,
+      "title": "자동 실행",
+      "state": "working",
+      "updated_at": "2026-12-28T10:38:32+09:00"
+    },
+    {
       "number": 52203649071,
       "title": "자동 실행 · 이슈 #414",
       "state": "fail",
       "updated_at": "2026-12-28T10:38:26+09:00"
     },
     {
-      "number": 52203522952,
-      "title": "자동 실행",
-      "state": "working",
-      "updated_at": "2026-12-28T10:37:20+09:00"
-    },
-    {
-      "number": 52203519164,
-      "title": "직원 작업 실행",
-      "state": "working",
-      "updated_at": "2026-12-28T10:37:18+09:00"
-    },
-    {
       "number": 52203518541,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-28T10:37:18+09:00"
     },
     {

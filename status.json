@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:04:21+09:00",
+  "updated_at": "2026-12-28T13:12:26+09:00",
   "staff": [
     {
       "id": "groq",
@@ -33,16 +33,16 @@
     },
     {
       "id": "bori",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "새 일감 살피는 중"
+      "status": "working",
+      "status_label": "검수 중",
+      "detail": "초안 1건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 1,
-    "open_prs": 0,
+    "open_prs": 1,
     "merged_prs": 130,
-    "staff_working": 1,
+    "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
@@ -51,7 +51,7 @@
       "title": "블로그 글",
       "state": "review",
       "staff": "groq",
-      "updated_at": "2026-12-28T10:48:36+09:00"
+      "updated_at": "2026-12-28T13:12:23+09:00"
     },
     {
       "number": 416,
@@ -76,6 +76,13 @@
     }
   ],
   "reports": [
+    {
+      "number": 419,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-28T13:12:18+09:00"
+    },
     {
       "number": 415,
       "title": "영상·클립",
@@ -107,9 +114,27 @@
   ],
   "runs": [
     {
-      "number": 52206583689,
+      "number": 52222387849,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-28T13:12:22+09:00"
+    },
+    {
+      "number": 52222253500,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-28T13:11:16+09:00"
+    },
+    {
+      "number": 52222249731,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-28T13:11:15+09:00"
+    },
+    {
+      "number": 52206583689,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-28T11:03:10+09:00"
     },
     {

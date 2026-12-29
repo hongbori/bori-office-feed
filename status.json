@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-29T23:14:29+09:00",
+  "updated_at": "2026-12-29T23:15:34+09:00",
   "staff": [
+    {
+      "id": "openrouter",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #456 작업 중"
+    },
     {
       "id": "gemini",
       "status": "idle",
@@ -9,12 +15,6 @@
     },
     {
       "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
-    },
-    {
-      "id": "openrouter",
       "status": "idle",
       "status_label": "대기",
       "detail": "지금 맡은 일감 없음"
@@ -39,13 +39,20 @@
     }
   ],
   "kpi": {
-    "open_issues": 0,
+    "open_issues": 1,
     "open_prs": 0,
     "merged_prs": 143,
-    "staff_working": 0,
+    "staff_working": 1,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 456,
+      "title": "자동화 작업",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-29T23:14:50+09:00"
+    },
     {
       "number": 453,
       "title": "기획·분석",
@@ -100,9 +107,21 @@
   ],
   "runs": [
     {
-      "number": 52538816188,
+      "number": 52538980334,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-29T23:14:55+09:00"
+    },
+    {
+      "number": 52538974875,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-29T23:14:53+09:00"
+    },
+    {
+      "number": 52538816188,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-29T23:14:00+09:00"
     },
     {
@@ -122,18 +141,6 @@
       "title": "자동 실행 · 이슈 #452",
       "state": "fail",
       "updated_at": "2026-12-29T23:10:54+09:00"
-    },
-    {
-      "number": 52538099606,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-29T23:10:07+09:00"
-    },
-    {
-      "number": 52538092320,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-29T23:10:05+09:00"
     }
   ]
 }

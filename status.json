@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-29T18:12:21+09:00",
+  "updated_at": "2026-12-29T18:16:54+09:00",
   "staff": [
     {
       "id": "gemini",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #446 작업 중"
     },
     {
       "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #447 작업 중"
     },
     {
       "id": "openrouter",
@@ -39,13 +39,27 @@
     }
   ],
   "kpi": {
-    "open_issues": 0,
+    "open_issues": 2,
     "open_prs": 0,
     "merged_prs": 142,
-    "staff_working": 0,
+    "staff_working": 2,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 447,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-29T18:16:17+09:00"
+    },
+    {
+      "number": 446,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-29T18:16:14+09:00"
+    },
     {
       "number": 440,
       "title": "블로그 글",
@@ -100,52 +114,22 @@
   ],
   "runs": [
     {
-      "number": 52488568178,
+      "number": 52489329607,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-29T18:11:45+09:00"
+      "updated_at": "2026-12-29T18:16:23+09:00"
     },
     {
-      "number": 52488099366,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-29T18:08:52+09:00"
-    },
-    {
-      "number": 52488086018,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-29T18:08:47+09:00"
-    },
-    {
-      "number": 52488074895,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-29T18:08:43+09:00"
-    },
-    {
-      "number": 52488039926,
-      "title": "자동 실행",
-      "state": "fail",
-      "updated_at": "2026-12-29T18:08:30+09:00"
-    },
-    {
-      "number": 52487915244,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-29T18:07:42+09:00"
-    },
-    {
-      "number": 52487910946,
+      "number": 52489320562,
       "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-29T18:07:41+09:00"
+      "state": "working",
+      "updated_at": "2026-12-29T18:16:20+09:00"
     },
     {
-      "number": 52487902945,
+      "number": 52489310901,
       "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2026-12-29T18:07:37+09:00"
+      "state": "working",
+      "updated_at": "2026-12-29T18:16:16+09:00"
     }
   ]
 }

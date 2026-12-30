@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T09:51:27+09:00",
+  "updated_at": "2026-12-30T09:52:07+09:00",
   "staff": [
-    {
-      "id": "gemini",
-      "status": "working",
-      "status_label": "작업 중",
-      "detail": "이슈 #458 작업 중"
-    },
     {
       "id": "groq",
       "status": "working",
       "status_label": "작업 중",
       "detail": "이슈 #459 작업 중"
+    },
+    {
+      "id": "gemini",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #458 작업 중"
     },
     {
       "id": "openrouter",
@@ -35,12 +35,12 @@
       "id": "bori",
       "status": "working",
       "status_label": "검수 중",
-      "detail": "초안 1건 검수 대기"
+      "detail": "초안 2건 검수 대기"
     }
   ],
   "kpi": {
     "open_issues": 3,
-    "open_prs": 1,
+    "open_prs": 2,
     "merged_prs": 143,
     "staff_working": 4,
     "staff_total": 6
@@ -51,7 +51,14 @@
       "title": "자동화 작업",
       "state": "review",
       "staff": "openrouter",
-      "updated_at": "2026-12-30T09:50:48+09:00"
+      "updated_at": "2026-12-30T09:52:03+09:00"
+    },
+    {
+      "number": 458,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-30T09:51:28+09:00"
     },
     {
       "number": 459,
@@ -59,13 +66,6 @@
       "state": "review",
       "staff": "groq",
       "updated_at": "2026-12-30T09:50:44+09:00"
-    },
-    {
-      "number": 458,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "gemini",
-      "updated_at": "2026-12-30T09:50:41+09:00"
     },
     {
       "number": 456,
@@ -90,6 +90,13 @@
     }
   ],
   "reports": [
+    {
+      "number": 462,
+      "title": "자동화 작업",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-30T09:51:59+09:00"
+    },
     {
       "number": 461,
       "title": "블로그 글",
@@ -128,9 +135,27 @@
   ],
   "runs": [
     {
-      "number": 52649354269,
+      "number": 52649531032,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-30T09:52:03+09:00"
+    },
+    {
+      "number": 52649454965,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2026-12-30T09:51:33+09:00"
+    },
+    {
+      "number": 52649444091,
+      "title": "자동 실행",
+      "state": "fail",
+      "updated_at": "2026-12-30T09:51:28+09:00"
+    },
+    {
+      "number": 52649354269,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2026-12-30T09:50:52+09:00"
     },
     {
@@ -148,7 +173,7 @@
     {
       "number": 52649331992,
       "title": "직원 작업 실행",
-      "state": "working",
+      "state": "done",
       "updated_at": "2026-12-30T09:50:43+09:00"
     },
     {

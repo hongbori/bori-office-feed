@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-30T21:50:40+09:00",
+  "updated_at": "2026-12-31T09:01:38+09:00",
   "staff": [
     {
       "id": "gemini",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
-    },
-    {
-      "id": "groq",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #464 작업 중"
     },
     {
       "id": "openrouter",
-      "status": "idle",
-      "status_label": "대기",
-      "detail": "지금 맡은 일감 없음"
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #465 작업 중"
+    },
+    {
+      "id": "groq",
+      "status": "working",
+      "status_label": "작업 중",
+      "detail": "이슈 #466 작업 중"
     },
     {
       "id": "hermes",
@@ -39,13 +39,34 @@
     }
   ],
   "kpi": {
-    "open_issues": 0,
+    "open_issues": 3,
     "open_prs": 0,
     "merged_prs": 144,
-    "staff_working": 0,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
+    {
+      "number": 466,
+      "title": "기획·분석",
+      "state": "review",
+      "staff": "groq",
+      "updated_at": "2026-12-31T08:52:32+09:00"
+    },
+    {
+      "number": 465,
+      "title": "영상·클립",
+      "state": "review",
+      "staff": "openrouter",
+      "updated_at": "2026-12-31T08:52:30+09:00"
+    },
+    {
+      "number": 464,
+      "title": "블로그 글",
+      "state": "review",
+      "staff": "gemini",
+      "updated_at": "2026-12-31T08:52:29+09:00"
+    },
     {
       "number": 458,
       "title": "블로그 글",
@@ -100,52 +121,28 @@
   ],
   "runs": [
     {
-      "number": 52753502422,
+      "number": 52865603314,
       "title": "자동 실행",
       "state": "working",
-      "updated_at": "2026-12-30T21:50:03+09:00"
+      "updated_at": "2026-12-31T08:52:35+09:00"
     },
     {
-      "number": 52753390171,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-30T21:49:21+09:00"
+      "number": 52865599742,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-31T08:52:34+09:00"
     },
     {
-      "number": 52753384705,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-30T21:49:19+09:00"
+      "number": 52865596486,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-31T08:52:32+09:00"
     },
     {
-      "number": 52699120778,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-30T15:59:35+09:00"
-    },
-    {
-      "number": 52699041760,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-30T15:58:57+09:00"
-    },
-    {
-      "number": 52658786767,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-30T10:57:36+09:00"
-    },
-    {
-      "number": 52658658121,
-      "title": "자동 실행",
-      "state": "done",
-      "updated_at": "2026-12-30T10:56:37+09:00"
-    },
-    {
-      "number": 52658654305,
-      "title": "자동 출근 배분",
-      "state": "done",
-      "updated_at": "2026-12-30T10:56:35+09:00"
+      "number": 52865594544,
+      "title": "직원 작업 실행",
+      "state": "working",
+      "updated_at": "2026-12-31T08:52:31+09:00"
     }
   ]
 }

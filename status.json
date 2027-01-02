@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:52:16+09:00",
+  "updated_at": "2027-01-02T10:53:28+09:00",
   "staff": [
     {
       "id": "gemini",
@@ -33,16 +33,16 @@
     },
     {
       "id": "bori",
-      "status": "working",
-      "status_label": "검수 중",
-      "detail": "초안 2건 검수 대기"
+      "status": "idle",
+      "status_label": "대기",
+      "detail": "새 일감 살피는 중"
     }
   ],
   "kpi": {
     "open_issues": 3,
-    "open_prs": 2,
+    "open_prs": 0,
     "merged_prs": 145,
-    "staff_working": 4,
+    "staff_working": 3,
     "staff_total": 6
   },
   "issues": [
@@ -91,20 +91,6 @@
   ],
   "reports": [
     {
-      "number": 479,
-      "title": "블로그 글",
-      "state": "review",
-      "staff": "groq",
-      "updated_at": "2027-01-02T00:51:32+09:00"
-    },
-    {
-      "number": 478,
-      "title": "영상·클립",
-      "state": "review",
-      "staff": "openrouter",
-      "updated_at": "2027-01-02T00:51:10+09:00"
-    },
-    {
       "number": 467,
       "title": "블로그 글",
       "state": "done",
@@ -135,9 +121,21 @@
   ],
   "runs": [
     {
-      "number": 53161579406,
+      "number": 53232153544,
       "title": "자동 실행",
       "state": "working",
+      "updated_at": "2027-01-02T10:52:55+09:00"
+    },
+    {
+      "number": 53232150363,
+      "title": "자동 출근 배분",
+      "state": "working",
+      "updated_at": "2027-01-02T10:52:53+09:00"
+    },
+    {
+      "number": 53161579406,
+      "title": "자동 실행",
+      "state": "done",
       "updated_at": "2027-01-02T00:51:43+09:00"
     },
     {
@@ -169,18 +167,6 @@
       "title": "자동 실행",
       "state": "done",
       "updated_at": "2027-01-02T00:49:39+09:00"
-    },
-    {
-      "number": 53161328047,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2027-01-02T00:49:37+09:00"
-    },
-    {
-      "number": 53161324151,
-      "title": "직원 작업 실행",
-      "state": "done",
-      "updated_at": "2027-01-02T00:49:35+09:00"
     }
   ]
 }
